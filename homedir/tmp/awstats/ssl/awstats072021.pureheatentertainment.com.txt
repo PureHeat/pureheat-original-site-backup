@@ -1,0 +1,477 @@
+AWSTATS DATA FILE 7.7 (build 20180105)
+# If you remove this file, all statistics for date 202107 will be lost/reset.
+# Last config file used to build this data file was /home/nr4apna7mqed/tmp/awstats/ssl/awstats.pureheatentertainment.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2030                
+POS_TIME 2702                
+POS_VISITOR 10573               
+POS_DAY 13131               
+POS_DOMAIN 3367                
+POS_LOGIN 3685                
+POS_ROBOT 3840                
+POS_WORMS 4206                
+POS_EMAILSENDER 4337                
+POS_EMAILRECEIVER 4480                
+POS_SESSION 13713               
+POS_SIDER 13903               
+POS_FILETYPES 4615                
+POS_DOWNLOADS 4733                
+POS_OS 4781                
+POS_BROWSER 4910                
+POS_SCREENSIZE 5166                
+POS_UNKNOWNREFERER 5240                
+POS_UNKNOWNREFERERBROWSER 5750                
+POS_ORIGIN 6255                
+POS_SEREFERRALS 6387                
+POS_PAGEREFS 6531                
+POS_SEARCHWORDS 6679                
+POS_KEYWORDS 6831                
+POS_MISC 2366                
+POS_ERRORS 6890                
+POS_CLUSTER 3541                
+POS_SIDER_404 6991                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20210801034946 1 0 11144056952066
+FirstTime 20210701011604
+LastTime 20210730115059
+LastUpdate 20210802025728 1 0 0 0 0
+TotalVisits 71                  
+TotalUnique 65                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 65                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+QuickTimeSupport 0 0 0
+RealPlayerSupport 0 0 0
+FlashSupport 0 0 0
+PDFSupport 0 0 0
+TotalMisc 0 0 0
+JavascriptDisabled 0 0 0
+DirectorSupport 0 0 0
+JavaEnabled 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 0 0 0 5 12 24039
+1 3 3 46154 3 8 20611
+2 1 1 20356 0 2 1714
+3 27 27 176762 3 19 35525
+4 8 8 43536 3 8 17183
+5 3 3 46154 1 7 10584
+6 2 2 25798 4 32 242069
+7 1 1 20356 9 18 219367
+8 0 0 0 3 6 9727
+9 2 2 10884 2 8 16026
+10 3 3 31240 0 5 3428
+11 2 2 25798 1 6 10569
+12 1 1 20356 4 10 27752
+13 1 1 5442 2 5 8013
+14 0 0 0 4 5 18040
+15 4 4 21768 3 9 20596
+16 3 3 31240 5 10 25196
+17 7 8 61646 30 80 92951
+18 4 4 66510 7 9 74255
+19 1 1 20356 56 60 106058
+20 1 1 20356 1 4 8013
+21 1 1 5442 2 7 10584
+22 1 1 5442 2 5 14297
+23 4 4 51596 3 6 18897
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 8
+us 55 55 478278
+gr 7 7 142492
+in 6 7 41290
+de 5 5 27210
+nl 4 4 21768
+ar 1 1 5442
+cn 1 1 20356
+ru 1 1 20356
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 6
+AhrefsBot/ 46 250332 20210731165403 0
+bingbot/ 21 241559 20210723061518 0
+bingpreview 7 232960 20210704180838 0
+bot[\s_+:,\.\;\/\\-] 5 27210 20210731180415 0
+no_user_agent 3 20356 20210706163236 0
+SemrushBot/ 2 10884 20210719200312 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 3
+html 78 737670 0 0
+Unknown 2 10884 0 0
+css 1 8638 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 5
+win10 2 2
+linuxandroid 5 5
+Unknown 18 18
+macosx 7 6
+linux 49 49
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 10
+firefox84.0 5 5
+chrome72.0.3626.119 1 1
+chrome85.0.4183.121 7 6
+firefox62.0 1 1
+Unknown 18 18
+firefox88.0 1 1
+chrome83.0.4103.97 42 42
+chrome81.0.4044.129 1 1
+chrome78.0.3904.62 4 4
+chrome70.0.3538.80 1 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 2
+NetSystemsResearch_studies_the_availability_of_various_services_across_the_internet._Our_website_is_netsystemsresearch.com 20210726051000
+Expanse,_a_Palo_Alto_Networks_company,_searches_across_the_global_IPv4_space_multiple_times_per_day_to_identify_customers&#39;_presences_on_the_Internet._If_you_would_like_to_be_excluded_from_our_scans,_please_send_IP_addresses/domains_to:_scaninfo@paloaltonetworks.com 20210730115059
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 2
+Expanse,_a_Palo_Alto_Networks_company,_searches_across_the_global_IPv4_space_multiple_times_per_day_to_identify_customers&#39;_presences_on_the_Internet._If_you_would_like_to_be_excluded_from_our_scans,_please_send_IP_addresses/domains_to:_scaninfo@paloaltonetworks.com 20210730115059
+NetSystemsResearch_studies_the_availability_of_various_services_across_the_internet._Our_website_is_netsystemsresearch.com 20210726051000
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 80 81
+From1 0 0
+From2 0 0
+From3 0 0
+From4 0 0
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 2
+404 237 251945
+301 1 248
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 122
+/mh/phone.do 1 -
+/store/errors/503.php 1 -
+/js/chat/chat.js 1 -
+/public/admin.php/api/index/loansList 1 -
+/user/userlist 1 -
+/js/common.js 1 -
+/demo/rss/order/new 1 -
+/Content/common/web/CommonActivity.css 1 -
+/fePublicInfo/ 1 -
+/magento/downloader/index.php 1 -
+/dev/rss/catalog/notifystock 1 -
+/static/login/js/lk/order.js 1 -
+/mobile/config.js 1 -
+/css/app.css 1 -
+/banner.do 1 -
+/views/home/home.js 1 -
+/api/content_bottom 1 -
+/shop/rss/catalog/review 1 -
+/.env 1 -
+/old/downloader/index.php 1 -
+/static/wap/js/common.js 1 -
+/test/rss/order/new 1 -
+/errors/503.php 1 -
+/static/data/thirdgames.json 1 -
+/admin/webadmin.php 1 -
+/validate.php 2 -
+/shop/errors/503.php 1 -
+/staging/errors/503.php 1 -
+/rss/catalog/review 1 -
+/shop/downloader/index.php 1 -
+/staging/index.php/admin/ 1 -
+/css/view/main/goin.css 1 -
+/jiaoyimao/default.css 1 -
+/dev/rss/catalog/review 1 -
+/public/css/style.css 1 -
+/css/info.css 1 -
+/static/admincp/js/common.js 1 -
+/assets/js/dmshub.js 1 -
+/getConfig/getArticle.do 1 -
+/getLocale 1 -
+/shop/rss/catalog/notifystock 1 -
+/staging/rss/order/new 1 -
+/test/index.php/admin/ 1 -
+/store/rss/order/new 1 -
+/demo/index.php/admin/ 1 -
+/files/pub_rem.js 1 -
+/old/index.php/admin/ 1 -
+/resources/css/headernav.css 1 -
+/dev/downloader/index.php 1 -
+/demo/rss/catalog/notifystock 1 -
+/api/uploads/apimap 1 -
+/Home/Bind/binding 1 -
+/robots.txt 110 -
+/Public/css/errorCss.css 1 -
+/otc/ 1 -
+/demo/downloader/index.php 1 -
+/api/index/loansList 1 -
+/old/rss/order/new 1 -
+/sitemap.xml 1 -
+/store/index.php/admin/ 1 -
+/common/template/lottery/lecai/css/style.css 1 -
+/old/errors/503.php 2 -
+/shop/index.php/admin/ 1 -
+/store/downloader/index.php 1 -
+/static/data/configjs.js 1 -
+/iframe/rankgiftgotapi/1005 1 -
+/old/rss/catalog/review 1 -
+/csjs/bankCheck.js 1 -
+/Public/css/_pk10.css 1 -
+/anquan/qgga.asp 1 -
+/css/view/main/style.css 1 -
+/Templates/user/finance/css/userPay.css 1 -
+/rss/catalog/notifystock 1 -
+/store/rss/catalog/review 1 -
+/test/rss/catalog/notifystock 1 -
+/manager/js/left.js 1 -
+/css/nsc/reset.css 1 -
+/magento/rss/order/new 1 -
+/magento/rss/catalog/notifystock 1 -
+/skin/js/common.js 1 -
+/index.html 4 -
+/downloader/index.php 1 -
+/skin/main/onload.js 1 -
+/staging/downloader/index.php 1 -
+/Public/home/js/check.js 1 -
+/demo/rss/catalog/review 1 -
+/images/src_images_but_dianz_s.png 1 -
+/staging/rss/catalog/notifystock 1 -
+/dev/errors/503.php 1 -
+/user/allroleinfo 1 -
+/config.php 1 -
+/magento/errors/503.php 1 -
+/magento/index.php/admin/ 1 -
+/static/data/gamedatas.js 1 -
+/ajax/allcoin_a/id/0 1 -
+/dev/rss/order/new 1 -
+/old/rss/catalog/notifystock 1 -
+/template/css/login.css 1 -
+/room/getRoomBangFans 1 -
+/shop/rss/order/new 1 -
+/locale/Goex/zh/common.js 1 -
+/test/rss/catalog/review 1 -
+/test/downloader/index.php 1 -
+/api/web/user/getIndexData.php 1 -
+/template/js/comm/Confrim.js 1 -
+/magento/rss/catalog/review 1 -
+/v1/management/tenant/getSpeedDomain 1 -
+/myConfig.js 1 -
+/dev/index.php/admin/ 1 -
+/files/pub_reset.css 1 -
+/test/errors/503.php 1 -
+/Public/Home/js/cls.js 1 -
+/Res/font/font.css 1 -
+/demo/errors/503.php 1 -
+/staging/rss/catalog/review 1 -
+/store/rss/catalog/notifystock 1 -
+/static/home/css2/login--1.css 1 -
+/static/index/js/lk/order.js 1 -
+/.git/config 1 -
+/api/Index/getLottery 1 -
+/homes/ 2 -
+/rss/order/new 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 65
+103.72.146.62 6 7 41290 20210714172024
+137.226.113.44 5 5 27210 20210729054232
+34.217.14.202 2 2 10884 20210709163904
+212.129.152.41 2 2 10884 20210725232310
+92.118.160.45 2 2 40712 20210717033244
+92.118.160.57 2 2 40712 20210726051000
+34.222.79.26 2 2 10884 20210715043856
+81.69.191.124 2 2 10884 20210702094906
+34.96.130.6 1 1 20356 20210713164428
+34.77.162.24 1 1 20356 20210713062902
+34.77.162.3 1 1 20356 20210710015546
+34.220.159.36 1 1 5442 20210715035637
+34.219.253.235 1 1 5442 20210728032347
+34.220.91.172 1 1 5442 20210713101351
+54.186.137.206 1 1 5442 20210721043522
+34.86.35.4 1 1 20356 20210716103734
+92.118.160.9 1 1 20356 20210705055552
+34.209.63.242 1 1 5442 20210722034416
+144.86.173.136 1 1 20356 20210720033557
+54.186.184.20 1 1 5442 20210713101412
+92.118.160.41 1 1 20356 20210716232047
+34.86.35.26 1 1 20356 20210716181731
+54.213.53.155 1 1 5442 20210715043819
+50.112.68.230 1 1 5442 20210704032731
+34.220.134.131 1 1 5442 20210727031902
+35.162.231.184 1 1 5442 20210701155712
+54.149.116.177 1 1 5442 20210729031310
+34.213.12.236 1 1 5442 20210715041139
+34.209.101.142 1 1 5442 20210730034358
+34.214.91.170 1 1 5442 20210709155516
+34.209.9.115 1 1 5442 20210717033129
+54.245.182.176 1 1 5442 20210721043435
+54.212.14.76 1 1 5442 20210707061550
+144.86.173.154 1 1 20356 20210726182623
+34.222.3.153 1 1 5442 20210724033558
+35.164.6.210 1 1 5442 20210710034320
+54.185.25.235 1 1 5442 20210710034338
+144.86.173.13 1 1 20356 20210723071241
+34.221.86.121 1 1 5442 20210717034235
+54.149.195.110 1 1 5442 20210715041839
+54.201.45.77 1 1 5442 20210726032051
+54.187.88.30 1 1 5442 20210709163823
+54.244.204.49 1 1 5442 20210730033923
+95.181.238.12 1 1 20356 20210721195212
+186.13.122.70 1 1 5442 20210704182204
+92.118.160.37 1 1 20356 20210711203454
+61.135.15.167 1 1 20356 20210728182801
+34.96.130.15 1 1 20356 20210705125807
+34.220.127.54 1 1 5442 20210701155641
+34.219.233.196 1 1 5442 20210722034436
+54.202.238.75 1 1 5442 20210728032305
+34.221.59.206 1 1 5442 20210723032724
+34.86.35.27 1 1 20356 20210701171716
+54.214.99.2 1 1 5442 20210715035645
+18.236.252.159 1 1 5442 20210715035510
+54.245.190.118 1 1 5442 20210711031544
+144.86.173.95 1 1 20356 20210730115059
+18.191.120.139 1 1 20356 20210707025454
+54.185.240.173 1 1 5442 20210726031937
+54.188.193.130 1 1 5442 20210729031245
+54.200.135.1 1 1 5442 20210724034044
+52.12.137.27 1 1 5442 20210711211334
+52.13.59.83 1 1 5442 20210715041214
+52.39.168.135 1 1 5442 20210730033907
+34.216.64.92 1 1 5442 20210725033612
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 25
+20210701 4 4 36682 4
+20210702 2 2 10884 1
+20210704 3 3 31240 3
+20210705 2 2 40712 2
+20210707 2 2 25798 2
+20210708 1 1 5442 1
+20210709 5 5 42124 4
+20210710 3 3 31240 3
+20210711 3 3 31240 3
+20210713 4 4 51596 4
+20210714 6 7 41290 1
+20210715 10 10 54420 9
+20210716 3 3 61068 3
+20210717 3 3 31240 3
+20210720 1 1 20356 1
+20210721 3 3 31240 3
+20210722 3 3 16326 3
+20210723 2 2 25798 2
+20210724 2 2 10884 2
+20210725 3 3 16326 2
+20210726 4 4 51596 4
+20210727 1 1 5442 1
+20210728 3 3 31240 3
+20210729 3 3 16326 3
+20210730 4 4 36682 4
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 5
+0s-30s 66
+30mn-1h 1
+5mn-15mn 2
+15mn-30mn 1
+2mn-5mn 1
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 5
+/ 76 711872 70 69
+/index.php/admin/ 1 20356 1 1
+/index.php/Index/register.html 1 5442 0 1
+/index.php/sign 1 5442 0 0
+/index.php/Wap/Api/getSystemNotice 1 5442 0 0
+END_SIDER

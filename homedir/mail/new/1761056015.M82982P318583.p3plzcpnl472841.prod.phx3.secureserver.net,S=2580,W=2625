@@ -1,0 +1,45 @@
+Return-Path: <>
+Delivered-To: nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net
+Received: from p3plzcpnl472841.prod.phx3.secureserver.net
+	by p3plzcpnl472841.prod.phx3.secureserver.net with LMTP
+	id sPr3Ag+V92h33AQAkUzW7Q
+	(envelope-from <>)
+	for <nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net>; Tue, 21 Oct 2025 07:13:35 -0700
+Return-path: <>
+Envelope-to: nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net
+Delivery-date: Tue, 21 Oct 2025 07:13:35 -0700
+Received: from mailnull by p3plzcpnl472841.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	id 1vBD7G-00000001LTd-42Zw
+	for nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net;
+	Tue, 21 Oct 2025 07:13:35 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@p3plzcpnl472841.prod.phx3.secureserver.net>
+To: nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net
+References: <E1vBD7F-00000001LTS-46as@p3plzcpnl472841.prod.phx3.secureserver.net>
+Subject: Mail failure - rejected by local scanning code
+Message-Id: <E1vBD7G-00000001LTd-42Zw@p3plzcpnl472841.prod.phx3.secureserver.net>
+Date: Tue, 21 Oct 2025 07:13:34 -0700
+
+A message that you sent was rejected by the local scanning code that
+checks incoming messages on this system. The following error was given:
+
+  This message was classified as SPAM and may not be delivered
+
+------ This is a copy of your message, including all the headers. ------
+
+Received: from nr4apna7mqed by p3plzcpnl472841.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	(envelope-from <nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net>)
+	id 1vBD7F-00000001LTS-46as
+	for pureHeatBiz@gmail.com;
+	Tue, 21 Oct 2025 07:13:33 -0700
+To: pureHeatBiz@gmail.com
+Subject: Contact Form Details
+From: afNyZXFuqLbgHHtRUYPeJ <ezowimef193@gmail.com>
+Reply-To: ezowimef193@gmail.com
+MIME-Version: 1.0
+Content-Type: text/html; charset=ISO-8859-1
+X-Mailer: PHP/7.4.33
+Message-Id: <E1vBD7F-00000001LTS-46as@p3plzcpnl472841.prod.phx3.secureserver.net>
+Date: Tue, 21 Oct 2025 07:13:33 -0700
+
+<html><body><strong><h1>#LoveExcelsAll</h1></strong><table rules="all" style="border-color: #666;" cellpadding="10"><tr style='background: #eee;'><td><strong>Name:</strong> </td><td>afNyZXFuqLbgHHtRUYPeJ</td></tr><tr><td><strong>Email:</strong> </td><td>ezowimef193@gmail.com</td></tr><tr><td><strong>Phone Number:</strong> </td><td>6441173755</td></tr><tr><td><strong>Message:</strong> </td><td>nRIrZsDCOGVkSpmJFR</td></tr><tr><td><strong>IN FOR SPECIAL EVENTS, AND OFFERS? </strong> </td><td>No dont sign me up for special offers!</td></tr></table></body></html>

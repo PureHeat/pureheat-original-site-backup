@@ -1,0 +1,403 @@
+AWSTATS DATA FILE 7.7 (build 20180105)
+# If you remove this file, all statistics for date 202202 will be lost/reset.
+# Last config file used to build this data file was /home/nr4apna7mqed/tmp/awstats/ssl/awstats.pureheatentertainment.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2030                
+POS_TIME 2704                
+POS_VISITOR 9572                
+POS_DAY 11376               
+POS_DOMAIN 3358                
+POS_LOGIN 3665                
+POS_ROBOT 3820                
+POS_WORMS 4182                
+POS_EMAILSENDER 4313                
+POS_EMAILRECEIVER 4456                
+POS_SESSION 11912               
+POS_SIDER 12059               
+POS_FILETYPES 4591                
+POS_DOWNLOADS 4691                
+POS_OS 4739                
+POS_BROWSER 4897                
+POS_SCREENSIZE 5394                
+POS_UNKNOWNREFERER 5468                
+POS_UNKNOWNREFERERBROWSER 6174                
+POS_ORIGIN 6875                
+POS_SEREFERRALS 7007                
+POS_PAGEREFS 7170                
+POS_SEARCHWORDS 7318                
+POS_KEYWORDS 7470                
+POS_MISC 2368                
+POS_ERRORS 7529                
+POS_CLUSTER 3521                
+POS_SIDER_404 7620                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20220301003313 5 703 10045305136173
+FirstTime 20220201031418
+LastTime 20220228040959
+LastUpdate 20220301050523 5 0 4 0 0
+TotalVisits 59                  
+TotalUnique 44                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 46                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+DirectorSupport 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+JavaEnabled 0 0 0
+FlashSupport 0 0 0
+PDFSupport 0 0 0
+JavascriptDisabled 0 0 0
+AddToFavourites 0 0 0
+QuickTimeSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 4 14 214192 3 7 15636
+1 4 4 5442 2 6 10194
+2 2 2 10884 3 11 22432
+3 19 19 112870 3 10 8840
+4 3 3 20356 53 57 96843
+5 0 0 0 1 3 23754
+6 2 2 10884 6 8 34293
+7 5 10 110523 3 8 17335
+8 3 3 10884 2 4 10539
+9 1 1 5442 1 3 8840
+10 3 3 31240 1 5 8495
+11 0 0 0 0 3 5097
+12 0 0 0 7 22 439397
+13 1 1 5442 1 2 3398
+14 2 2 40712 1 4 10539
+15 1 1 20356 2 6 17680
+16 1 1 20356 0 3 5097
+17 1 1 5442 1 4 10539
+18 2 2 25798 2 4 6796
+19 2 3 8784 2 7 11893
+20 2 2 25798 2 5 12238
+21 2 2 25798 2 5 8495
+22 2 3 70236 2 10 24476
+23 1 1 0 1 4 10539
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 7
+us 37 49 501214
+cn 11 11 5442
+gr 6 6 122136
+ca 4 9 110523
+de 3 3 16326
+ru 1 1 20356
+at 1 1 5442
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 6
+AhrefsBot/ 13 70746 20220228234114 0
+bingpreview 9 321590 20220220122730 0
+bingbot/ 8 105569 20220220121103 0
+no_user_agent 2 40712 20220218055057 0
+YandexBot/ 2 10884 20220217204146 0
+bot[\s_+:,\.\;\/\\-] 1 5442 20220226034215 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 2
+js 17 299131 0 0
+html 63 482308 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 7
+linuxandroid 3 3
+macosx11 12 2
+ios_iphone 9 4
+win10 12 12
+Unknown 12 12
+linux 30 30
+win7 2 0
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 22
+chrome92.0.4515.107 1 1
+firefox52.0 12 2
+firefox62.0 1 1
+chrome89.0.4389.90 1 1
+chrome72.0.1464.36 1 1
+safari 9 4
+chrome75.0.3423.108 1 1
+chrome79.0.3076.30 1 1
+Unknown 12 12
+chrome81.0.4044.129 6 6
+chrome75.0.1180.23 1 1
+android 3 3
+chrome73.0.3487.56 1 1
+chrome78.0.1884.6 1 1
+msie9.0 2 0
+chrome79.0.2785.40 1 1
+chrome71.0.3191.89 1 1
+chrome83.0.4103.97 19 19
+firefox84.0 3 3
+chrome70.0.381.85 1 1
+chrome70.0.3646.45 1 1
+chrome73.0.2791.10 1 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 4
+Expanse,_a_Palo_Alto_Networks_company,_searches_across_the_global_IPv4_space_multiple_times_per_day_to_identify_customers&#39;_presences_on_the_Internet._If_you_would_like_to_be_excluded_from_our_scans,_please_send_IP_addresses/domains_to:_scaninfo@paloaltonetworks.com 20220224225424
+NetSystemsResearch_studies_the_availability_of_various_services_across_the_internet._Our_website_is_netsystemsresearch.com 20220227211438
+Python/3.8_aiohttp/3.8.1 20220212005327
+Expanse_indexes_the_network_perimeters_of_our_customers._If_you_have_any_questions_or_concerns,_please_reach_out_to:_scaninfo@expanseinc.com 20220208224154
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 4
+NetSystemsResearch_studies_the_availability_of_various_services_across_the_internet._Our_website_is_netsystemsresearch.com 20220227211438
+Expanse_indexes_the_network_perimeters_of_our_customers._If_you_have_any_questions_or_concerns,_please_reach_out_to:_scaninfo@expanseinc.com 20220208224154
+Python/3.8_aiohttp/3.8.1 20220212005327
+Expanse,_a_Palo_Alto_Networks_company,_searches_across_the_global_IPv4_space_multiple_times_per_day_to_identify_customers&#39;_presences_on_the_Internet._If_you_would_like_to_be_excluded_from_our_scans,_please_send_IP_addresses/domains_to:_scaninfo@paloaltonetworks.com 20220224225424
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 59 71
+From1 0 0
+From2 4 9
+From3 0 0
+From4 0 0
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 1
+www_google_com 4 9
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 1
+404 158 268442
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 60
+/rss/catalog/notifystock 1 -
+/.env 14 -
+/demo/downloader/index.php 1 -
+/emergency.php 1 -
+/dev/errors/503.php 1 -
+/old/rss/catalog/review 1 -
+/staging/rss/catalog/review 1 -
+/shop/errors/503.php 1 -
+/dev/rss/catalog/notifystock 1 -
+/store/downloader/index.php 1 -
+/store/rss/catalog/review 1 -
+/magento/errors/503.php 1 -
+/dev/rss/order/new 1 -
+/shop/rss/order/new 1 -
+/test/rss/order/new 1 -
+/index.html 5 https://www.google.com
+/demo/errors/503.php 1 -
+/test/downloader/index.php 1 -
+/store/rss/catalog/notifystock 1 -
+/staging/errors/503.php 1 -
+/_profiler/phpinfo 1 -
+/store/rss/order/new 1 -
+/test/rss/catalog/notifystock 1 -
+/shop/downloader/index.php 1 -
+/dev/downloader/index.php 1 -
+/demo/rss/order/new 1 -
+/test/errors/503.php 1 -
+/dev/index.php/admin/ 1 -
+/magento/rss/catalog/notifystock 1 -
+/staging/index.php/admin/ 1 -
+/store/errors/503.php 1 -
+/.ftpconfig 1 -
+/old/downloader/index.php 1 -
+/magento/downloader/index.php 1 -
+/shop/rss/catalog/review 1 -
+/rss/order/new 1 -
+/demo/index.php/admin/ 1 -
+/dev/rss/catalog/review 1 -
+/old/errors/503.php 1 -
+/old/rss/order/new 1 -
+/robots.txt 81 -
+/store/index.php/admin/ 1 -
+/test/index.php/admin/ 1 -
+/staging/downloader/index.php 1 -
+/old/rss/catalog/notifystock 1 -
+//.env 2 -
+/shop/rss/catalog/notifystock 1 -
+/magento/rss/order/new 1 -
+/demo/rss/catalog/notifystock 1 -
+/shop/index.php/admin/ 1 -
+/demo/rss/catalog/review 1 -
+/staging/rss/order/new 1 -
+/staging/rss/catalog/notifystock 1 -
+/magento/index.php/admin/ 1 -
+/magento/rss/catalog/review 1 -
+/old/index.php/admin/ 1 -
+/downloader/index.php 1 -
+/rss/catalog/review 1 -
+/test/rss/catalog/review 1 -
+/errors/503.php 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 46
+114.119.150.149 10 10 0 20220228040959
+137.226.113.44 3 3 16326 20220217084859
+34.78.104.82 3 13 193836 20220212005327
+192.99.18.136 2 7 99639 20220206073759
+34.96.130.3 2 2 40712 20220203200830
+40.87.106.10 2 2 10884 20220221011301
+92.118.160.17 2 2 40712 20220226144817
+192.99.18.122 2 2 10884 20220223071932
+20.127.100.248 2 2 10884 20220225195701
+34.221.181.123 1 1 5442 20220208032651
+95.181.238.22 1 1 20356 20220209044048
+3.84.2.106 1 1 5442 20220223184318
+52.32.214.236 1 1 5442 20220201031418
+34.220.250.193 1 1 5442 20220220033744
+34.86.35.4 1 1 20356 20220221144504
+52.26.254.43 1 1 5442 20220220033902
+54.202.140.23 1 1 5442 20220210065444
+54.190.4.196 1 1 5442 20220227031353
+52.43.43.30 1 1 5442 20220225033657
+216.226.148.231 1 1 5442 20220215211633
+92.118.160.9 1 1 20356 20220218182706
+34.77.162.21 1 1 20356 20220208224154
+34.221.99.42 1 1 5442 20220203031816
+34.96.130.1 1 1 20356 20220224225424
+34.216.174.248 1 1 5442 20220214031248
+207.46.13.166 0 1 3342 
+157.55.39.128 0 1 29524 
+54.191.193.124 1 1 5442 20220201031652
+92.118.160.5 1 1 20356 20220220151020
+13.78.196.99 1 1 5442 20220226022437
+54.185.102.148 1 1 5442 20220212032554
+92.118.160.41 1 1 20356 20220227211438
+193.46.254.155 1 1 5442 20220216172809
+18.237.8.65 1 1 5442 20220208032231
+54.202.86.8 1 1 5442 20220203031851
+3.19.141.126 1 1 20356 20220208003148
+54.151.245.39 1 1 5442 20220222025108
+54.203.218.248 1 1 5442 20220212032118
+54.245.10.57 1 1 5442 20220227031419
+114.119.128.202 1 1 5442 20220219105845
+54.201.121.222 1 1 5442 20220214031357
+92.118.160.61 1 1 20356 20220213030931
+34.216.171.236 1 1 5442 20220222032305
+54.190.164.155 1 1 5442 20220225033639
+209.58.149.66 1 1 5442 20220203103020
+34.217.117.157 1 1 5442 20220210065438
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 23
+20220201 3 3 31240 3
+20220203 5 5 42124 5
+20220206 3 8 119995 2
+20220208 4 4 51596 4
+20220209 1 1 20356 1
+20220210 4 4 16326 4
+20220212 5 15 204720 3
+20220213 1 1 20356 1
+20220214 2 2 10884 2
+20220215 3 3 10884 3
+20220216 2 2 5442 2
+20220217 2 2 5442 2
+20220218 3 3 25798 3
+20220219 1 1 5442 1
+20220220 3 3 31240 3
+20220221 2 2 25798 2
+20220222 3 3 10884 3
+20220223 3 5 49192 2
+20220224 2 2 20356 2
+20220225 3 3 16326 3
+20220226 3 3 25798 3
+20220227 4 4 31240 4
+20220228 1 1 0 1
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 1
+0s-30s 59
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 2
+/ 62 461952 58 58
+/index.php/admin/ 1 20356 1 1
+END_SIDER

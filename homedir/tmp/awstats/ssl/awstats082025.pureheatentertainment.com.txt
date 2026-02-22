@@ -1,0 +1,559 @@
+AWSTATS DATA FILE 7.9 (build 20230108)
+# If you remove this file, all statistics for date 202508 will be lost/reset.
+# Last config file used to build this data file was /home/nr4apna7mqed/tmp/awstats/ssl/awstats.pureheatentertainment.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2064                
+POS_TIME 2742                
+POS_VISITOR 10225               
+POS_DAY 15139               
+POS_DOMAIN 3502                
+POS_LOGIN 3960                
+POS_ROBOT 4115                
+POS_WORMS 4876                
+POS_EMAILSENDER 5007                
+POS_EMAILRECEIVER 5150                
+POS_SESSION 15841               
+POS_FILESIZE 16659               
+POS_SIDER 16020               
+POS_FILETYPES 5285                
+POS_DOWNLOADS 5501                
+POS_OS 5585                
+POS_BROWSER 5814                
+POS_SCREENSIZE 6650                
+POS_UNKNOWNREFERER 6724                
+POS_UNKNOWNREFERERBROWSER 7449                
+POS_ORIGIN 7715                
+POS_SEREFERRALS 7852                
+POS_PAGEREFS 8015                
+POS_SEARCHWORDS 8189                
+POS_KEYWORDS 8341                
+POS_MISC 2406                
+POS_ERRORS 8400                
+POS_CLUSTER 3816                
+POS_SIDER_404 8502                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20250901032528 27 7351 13195665113293
+FirstTime 20250801015151
+LastTime 20250830184010
+LastUpdate 20250901055219 27 0 26 0 0
+TotalVisits 129                 
+TotalUnique 124                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 126                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+RealPlayerSupport 0 0 0
+FlashSupport 0 0 0
+AddToFavourites 0 1 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+QuickTimeSupport 0 0 0
+PDFSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 0 0 0 17 26 65563
+1 12 28 5478096 7 14 43136
+2 11 24 5341589 7 29 160183
+3 1 1 6330 5 13 41041
+4 4 4 79647 15 29 69380
+5 8 14 186719 12 43 309419
+6 17 43 10651168 12 28 52480
+7 11 24 5381681 22 63 561114
+8 1 1 6330 29 57 441733
+9 1 1 6330 18 38 340402
+10 14 17 139495 13 26 60079
+11 24 30 245995 27 62 468247
+12 17 17 114107 14 39 322949
+13 3 3 18990 7 23 170171
+14 2 2 10619 5 21 67483
+15 17 38 5501957 13 47 5378123
+16 2 2 10619 23 51 341768
+17 7 7 59070 34 43 109810
+18 2 5 65576 10 23 15818
+19 9 25 5388175 20 46 205998
+20 21 37 5482629 16 49 360461
+21 10 10 99518 13 32 33262
+22 2 2 12660 11 40 455865
+23 4 8 95709 7 15 62769
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 18
+us 122 227 32960803
+jp 19 19 101542
+in 17 43 10687659
+ca 9 10 219453
+cn 8 8 68749
+za 5 5 24327
+se 5 5 31650
+au 2 2 12660
+pl 2 5 65576
+gr 2 2 12660
+ru 2 10 154150
+eu 1 1 6330
+fi 1 1 5800
+be 1 1 6330
+br 1 1 6330
+id 1 1 6330
+gb 1 1 6330
+cl 1 1 6330
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 17
+AhrefsBot/ 178 2579750 20250831232257 0
+Googlebot/ 59 571219 20250831150926 0
+PetalBot 51 283673 20250831095926 0
+bingbot/ 18 335666 20250816083337 0
+bot[\s_+:,\.\;\/\\-] 16 5242955 20250830154136 0
+Applebot/ 15 154939 20250831225603 1
+Barkrowler 12 46668 20250829040946 0
+AdsBot\-Google[\x20]\( 10 107096 20250816022104 0
+MJ12bot/ 9 52200 20250831073522 0
+SemrushBot/ 8 35994 20250826213255 0
+SeznamBot/ 7 26368 20250825171911 0
+no_user_agent 6 146634 20250830052557 0
+scanner 5 31650 20250811085208 0
+nbot 3 36018 20250831115258 1
+survey 2 48878 20250811025214 0
+scrapy 2 12660 20250826132845 0
+Adsbot 1 5800 20250816021658 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 8
+html 136 1021081 0 0
+jpg 16 40161216 0 0
+css 51 244146 0 0
+php 21 127100 0 0
+txt 1 11888 0 0
+woff2 42 1491999 0 0
+Unknown 1 12053 0 0
+js 75 1313526 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 1
+/.well-known/security.txt 1 0 11888
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 13
+macosx9 1 1
+win8.1 1 1
+Unknown 31 30
+winlong 1 1
+ios_iphone 25 25
+macosx15 156 61
+linuxubuntu 1 1
+macosx 1 1
+win8 5 5
+macos12 4 4
+win10 40 27
+win7 5 5
+linux 72 38
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 40
+chrome74.0.3729.169 1 1
+chrome131.0.0.0 155 60
+chrome137.0.0.0 1 1
+chrome139.0.0.0 17 17
+chrome123.0.6312.86 8 0
+chrome63.0.3239.132 1 1
+firefox103.0 1 1
+chrome131.0.6778.33 4 4
+firefox56.0 1 1
+firefox139.0 5 5
+netscape5.0 3 3
+chrome91.0.4472.124 1 1
+chrome138.0.0.0 19 6
+chrome71.0.2623.112 1 1
+chrome134.0.0.0 4 4
+chrome105.0.0.0 4 4
+chrome66.0.3359.117 1 1
+firefox89.0 1 1
+chrome126.0.0.0 1 1
+firefox37.0 1 1
+chrome130.0.0.0 1 1
+chrome108.0.0.0 1 1
+chrome119.0.0.0 1 1
+firefox137.0 4 4
+firefox52.0 1 1
+chrome129.0.0.0 1 1
+Unknown 12 11
+safari17.0.96 1 1
+chrome114.0.0.0 6 6
+firefox140.0 1 1
+chrome138.0.7204.23 19 6
+chrome128.0.0.0 1 1
+mozilla 9 9
+chrome119.0.6045.214 2 2
+chrome86.0.4240.75 1 1
+safari13.0.3 25 25
+firefox33.0 5 5
+firefox43.0 1 1
+firefox133.0 20 7
+firefox118.0 1 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 8
+Mozilla/5.0 20250802013509
+Mozilla/5.0_(compatible;_CensysInspect/1.1;__https://about.censys.io/) 20250825111228
+Mozilla/5.0_(compatible;_InternetMeasurement/1.0;__https://internet-measurement.com/) 20250807032625
+okhttp/4.9.2 20250803154349
+Mozilla/5.0_AppleWebKit/605.1.15_(KHTML,_like_Gecko)_Chrome/139.0.0.0_Safari/605.1.15 20250826064959
+Mozilla/5.0_AppleWebKit/537.36_(KHTML,_like_Gecko)_Chrome/119.0.6045.214_Safari/537.36 20250806163630
+Hello_from_Palo_Alto_Networks,_find_out_more_about_our_scans_in_https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity 20250830230519
+Mozilla/5.0_zgrab/0.x 20250820193503
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 2
+Hello_from_Palo_Alto_Networks,_find_out_more_about_our_scans_in_https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity 20250830230519
+okhttp/4.9.2 20250803154349
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 147 178
+From1 0 0
+From2 1 1
+From3 1 1
+From4 51 163
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 1
+www_google_com 1 1
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 1
+https://www.quora.com 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 2
+421 8 2576
+404 387 404533
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 50
+/templates/protostar/templateDetails.xml 1 -
+/assets/elfinder/php/connector.minimal.php 1 -
+/sitemaps.xml 4 -
+/sitemap.xml.gz 4 -
+/webshell 8 -
+/typo3/ 1 -
+/service/api-docs/ 1 -
+/core/CHANGELOG.txt 1 -
+/klematis.jpg 12 https://pureheatentertainment.com/
+/sites/all/libraries/elfinder/php/connector.minimal.php 1 -
+/webshell.php 8 -
+/files.php 1 https://www.google.com
+/tel:9175479886 1 -
+/geju.php 1 -
+/.git/config 2 -
+/sitemap_index.xml 3 -
+/wp-json/ 2 -
+/templates/cassiopeia/templateDetails.xml 1 -
+/wp-login.php 1 -
+/admin/elFinder/php/connector.minimal.php 1 -
+/app_dev.php/_profiler/open 1 -
+/documents/First-Time_Inquiry_Policy.html 4 -
+/Telerik.Web.UI.WebResource.axd 1 -
+/wp-content/plugins/about.php 1 -
+/robots.txt 215 -
+/administrator/index.php 1 -
+/documents/privacy_policy.html 3 -
+/misc/drupal.js 1 -
+/apple-app-site-association 13 -
+/language/en-GB/en-GB.xml 1 -
+/administrator/manifests/files/joomla.xml 1 -
+/.well-known/security.txt 6 -
+/wp-includes/js/wp-emoji-release.min.js 1 -
+/ 26 -
+/CHANGELOG.txt 1 -
+/ads.txt 12 -
+/core/README.txt 1 -
+/elfinder/php/connector.minimal.php 1 -
+/admin/elfinder/php/connector.minimal.php 1 -
+/.well-known/apple-app-site-association 14 -
+/.DS_Store 1 -
+/typo3/index.php 1 -
+/sitemap.xml 6 -
+/elFinder/php/connector.minimal.php 1 -
+/favicon.png 1 -
+/shell.php 7 -
+/assets/plugins/elfinder/php/connector.minimal.php 1 -
+/wp.php 1 -
+/validate.php 2 -
+/shell 6 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 126
+172.59.223.97 12 38 10632538 20250815072813
+64.92.64.210 10 23 5374729 20250813201624
+49.13.222.163 7 20 5357312 20250802013726
+3.91.32.81 7 20 5322599 20250803154353
+44.245.221.40 6 19 5316269 20250807195620
+167.235.195.40 6 19 5316269 20250828025613
+49.13.51.11 6 19 5316269 20250828063630
+196.251.81.2 5 5 24327 20250813155958
+15.204.161.7 4 4 10674 20250811200511
+15.204.182.106 4 4 25320 20250810221912
+124.236.100.56 3 3 18990 20250820205042
+23.81.67.13 2 5 65576 20250822115145
+23.81.67.85 2 5 65576 20250810205714
+170.199.229.222 2 2 6689 20250820112950
+23.105.145.178 2 5 65576 20250816114642
+115.231.78.8 2 2 30769 20250818042554
+43.153.135.208 2 2 12660 20250825110233
+23.80.147.193 2 5 65576 20250801015152
+195.178.110.225 2 2 48878 20250811040630
+138.229.96.121 2 2 6689 20250824172504
+171.25.216.23 2 5 65576 20250802233036
+23.82.106.172 2 5 65576 20250828195713
+23.81.70.98 2 5 65576 20250824052910
+23.81.67.79 2 5 65576 20250818052757
+23.94.183.114 2 2 6689 20250816055147
+42.83.147.53 1 1 6330 20250821154207
+139.59.33.63 1 1 6330 20250816125236
+66.42.67.197 1 1 11915 20250829231435
+64.227.179.246 1 1 6330 20250806113809
+146.190.241.45 1 1 6330 20250810111125
+198.235.24.90 1 1 24439 20250826070822
+170.106.143.6 1 1 6330 20250820122451
+43.130.150.80 1 1 1048 20250805111824
+206.189.27.108 1 1 6330 20250818122154
+44.244.81.156 1 1 24439 20250828014025
+43.155.26.193 1 1 4289 20250815111057
+178.128.148.240 1 1 6330 20250824131847
+43.134.141.244 1 1 6330 20250815105558
+162.62.213.187 1 1 6330 20250805100700
+24.199.100.86 1 1 6330 20250822134845
+3.146.111.124 1 1 6330 20250820193503
+43.166.246.180 1 1 1048 20250820120836
+174.138.48.102 1 1 6330 20250830064403
+170.106.72.93 1 1 6330 20250825102152
+101.32.15.141 1 1 6330 20250810120527
+216.24.212.177 1 1 24439 20250830155859
+43.153.79.218 1 1 6330 20250820111604
+67.205.148.252 1 1 6330 20250804121306
+43.157.53.115 1 1 4289 20250820115429
+87.236.176.170 1 1 6330 20250807032625
+199.45.155.100 1 1 6330 20250822070749
+168.0.214.168 1 1 0 20250802122311
+81.29.134.51 1 1 5800 20250809172417
+116.203.252.1 1 1 3874 20250828071928
+138.197.169.50 1 1 6330 20250830122048
+198.235.24.223 1 1 24439 20250811120629
+13.219.92.157 1 1 5800 20250824172249
+205.210.31.49 1 1 24439 20250826045957
+52.202.246.72 1 1 4289 20250813170248
+43.157.38.228 1 1 6330 20250825111355
+198.235.24.79 1 1 12053 20250830172131
+43.157.153.236 1 1 6330 20250805103737
+203.83.11.14 1 1 6330 20250802013509
+177.54.159.125 1 1 6330 20250827020603
+3.94.189.53 1 1 6330 20250824115313
+198.235.24.196 1 1 24439 20250829172816
+157.230.191.115 1 1 6330 20250807081544
+45.153.157.51 1 1 0 20250801021824
+191.96.150.55 1 1 6330 20250813124608
+49.51.233.46 1 1 6330 20250805103205
+205.210.31.13 1 1 24439 20250801215736
+137.184.167.128 1 1 6330 20250808125150
+134.122.124.7 1 1 6330 20250812115827
+167.94.138.35 1 1 6330 20250816091418
+162.142.125.209 1 1 6330 20250819211539
+167.94.138.54 1 1 6330 20250823065624
+64.227.4.167 1 1 6330 20250805101718
+206.168.34.125 1 1 6330 20250823070649
+54.159.156.156 1 1 1048 20250819064156
+94.247.172.129 1 1 6330 20250818230020
+54.158.176.240 1 1 4289 20250806163630
+49.13.222.138 1 1 3874 20250828063137
+51.158.245.103 1 1 6330 20250827201236
+170.106.167.214 1 1 6330 20250810114936
+43.135.140.225 1 1 6330 20250820121430
+43.164.197.224 1 1 6330 20250815102956
+34.230.196.156 1 1 1048 20250826064959
+185.117.225.234 0 8 105272 
+102.135.95.19 1 1 6330 20250815150958
+165.140.243.7 1 1 6330 20250810162906
+178.62.247.101 1 1 6330 20250801203851
+34.234.80.242 1 1 4289 20250820143411
+43.130.71.237 1 1 4289 20250805105834
+93.158.91.24 1 1 6330 20250812210710
+146.190.134.203 1 1 6330 20250828124934
+43.155.157.239 1 1 6330 20250810110214
+205.210.31.95 1 1 24439 20250822014629
+43.130.110.130 1 1 6330 20250815100536
+206.168.34.112 1 1 6330 20250815025050
+137.184.165.4 1 1 6330 20250815214923
+206.168.34.73 1 1 6330 20250825111228
+216.24.212.253 1 1 11949 20250828111334
+209.38.121.91 1 1 6330 20250814123222
+43.157.148.38 1 1 6330 20250820114409
+54.70.139.231 1 1 24439 20250822054010
+198.235.24.81 1 1 24439 20250815071129
+5.133.192.99 1 1 6330 20250804214412
+3.225.208.90 1 1 6330 20250818113414
+159.203.38.0 1 1 6330 20250820122917
+23.105.147.147 2 5 65576 20250830184010
+43.166.7.113 1 1 4289 20250825112312
+54.236.65.248 1 1 6330 20250804123939
+199.45.155.89 1 1 6330 20250815022126
+93.158.91.25 1 1 6330 20250821145137
+198.235.24.156 1 1 24439 20250829213950
+159.203.60.218 1 1 6330 20250826152552
+45.156.129.66 1 1 6330 20250823214015
+205.210.31.37 0 1 11888 
+3.84.5.15 1 1 6330 20250811215127
+161.35.97.31 1 1 6330 20250821022450
+159.65.16.58 1 1 6330 20250802113824
+5.133.192.105 1 1 6330 20250829133741
+54.196.216.151 1 1 6330 20250802155149
+178.128.161.64 1 1 6330 20250812123926
+23.106.30.231 2 5 65576 20250809102415
+43.130.16.140 2 2 12660 20250815104826
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 29
+20250801 5 8 96345 4
+20250802 13 29 5441878 6
+20250803 7 20 5322599 1
+20250804 3 3 18990 3
+20250805 7 7 36987 7
+20250806 2 2 10619 2
+20250807 8 21 5328929 3
+20250808 2 2 30769 2
+20250809 3 6 71376 2
+20250810 11 14 122546 8
+20250811 8 8 72212 5
+20250812 3 3 18990 3
+20250813 17 30 5409675 4
+20250814 1 1 6330 1
+20250815 23 49 10718236 11
+20250816 7 10 91255 5
+20250818 7 10 115335 5
+20250819 2 2 7378 2
+20250820 12 12 60625 11
+20250821 3 3 18990 3
+20250822 6 9 127114 5
+20250823 3 3 18990 3
+20250824 7 10 90725 5
+20250825 5 5 29609 5
+20250826 4 4 56256 4
+20250827 2 2 12660 2
+20250828 19 48 10748580 8
+20250829 4 4 67123 4
+20250830 6 18 231888 5
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 4
+0s-30s 124
+30s-2mn 2
+5mn-15mn 1
+30mn-1h 2
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 11
+/ 112 960440 104 84
+/index.php 21 127100 8 19
+/documents/privacy_policy.html 13 50638 10 11
+/documents/First-Time_Inquiry_Policy.html 11 10003 6 8
+/fonts/librebaskerville/librebaskerville-regular-webfont.woff2 8 242620 0 2
+/fonts/librebaskerville/librebaskerville-bold-webfont.woff2 8 247868 0 2
+/fonts/montserrat/montserrat-bold-webfont.woff2 8 151481 0 0
+/fonts/montserrat/montserrat-regular-webfont.woff2 8 150599 0 0
+/css/font-awesome/fonts/fontawesome-webfont.woff2 8 617315 0 1
+/fonts/librebaskerville/librebaskerville-italic-webfont.woff2 2 82116 0 1
+/shell 1 12053 1 1
+END_SIDER
+
+# Payload Range - Payload Frequency
+BEGIN_FILESIZE 6
+0-44 72
+500-1K 154
+100-500 32
+2K-5K 153
+1K-2K 277
+5K+ 512
+END_FILESIZE

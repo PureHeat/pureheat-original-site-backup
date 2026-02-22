@@ -1,0 +1,1909 @@
+AWSTATS DATA FILE 7.9 (build 20230108)
+# If you remove this file, all statistics for date 202502 will be lost/reset.
+# Last config file used to build this data file was /home/nr4apna7mqed/tmp/awstats/awstats.pureheatentertainment.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2060                
+POS_TIME 2742                
+POS_VISITOR 29429               
+POS_DAY 62397               
+POS_DOMAIN 3645                
+POS_LOGIN 4553                
+POS_ROBOT 4708                
+POS_WORMS 5845                
+POS_EMAILSENDER 5976                
+POS_EMAILRECEIVER 6119                
+POS_SESSION 63218               
+POS_FILESIZE 64137               
+POS_SIDER 63429               
+POS_FILETYPES 6254                
+POS_DOWNLOADS 6452                
+POS_OS 6500                
+POS_BROWSER 6938                
+POS_SCREENSIZE 9752                
+POS_UNKNOWNREFERER 9826                
+POS_UNKNOWNREFERERBROWSER 10601               
+POS_ORIGIN 10930               
+POS_SEREFERRALS 11078               
+POS_PAGEREFS 11287               
+POS_SEARCHWORDS 11778               
+POS_KEYWORDS 11930               
+POS_MISC 2406                
+POS_ERRORS 11989               
+POS_CLUSTER 4409                
+POS_SIDER_404 12091               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20250301000247 145 33612 11849698653128
+FirstTime 20250201020009
+LastTime 20250228235145
+LastUpdate 20250301054956 145 0 144 0 0
+TotalVisits 1675                
+TotalUnique 823                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 855                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+RealPlayerSupport 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+QuickTimeSupport 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+JavaEnabled 0 0 0
+TotalMisc 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 103 116 7188006 23 45 4258428
+1 140 192 18194013 58 78 267502
+2 114 127 7312566 72 115 6363662
+3 145 258 20250019 95 108 244761
+4 78 93 1586869 58 78 267449
+5 107 123 2171808 111 151 6005392
+6 93 126 2154064 49 64 332886
+7 116 122 2089185 90 131 1348310
+8 97 97 1837055 85 93 136010
+9 123 136 2368254 55 102 1095787
+10 103 116 7055602 52 66 313910
+11 104 112 1956537 80 137 682972
+12 112 137 7323655 54 67 140454
+13 130 143 7355583 262 273 474162
+14 121 129 1985155 153 166 285073
+15 124 124 2210416 39 46 66743
+16 151 179 8146987 37 50 224303
+17 102 102 1723654 79 136 6786095
+18 96 101 1756600 83 113 6179273
+19 99 110 1726319 28 62 115293
+20 108 138 12421866 18 31 160110
+21 150 189 18487942 136 155 264416
+22 122 122 2355686 44 64 188926
+23 112 116 1860003 28 40 105550
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 47
+ru 1200 1216 28859350
+us 422 577 42780053
+cn 344 509 41561533
+jp 264 264 1599931
+lb 94 94 2297266
+ua 48 48 1075496
+ir 46 79 1547150
+ca 41 66 6099192
+gb 29 33 641199
+in 25 35 384802
+it 21 25 132451
+de 21 21 348918
+nl 20 20 284305
+se 14 18 426317
+cl 11 11 194273
+fr 10 10 244390
+bg 10 22 295320
+cz 10 10 171954
+co 9 22 5373808
+au 9 9 43676
+vn 9 9 159123
+pt 8 8 195512
+es 8 8 129773
+th 6 6 146634
+eu 6 6 26038
+ge 3 3 73317
+kr 2 2 48878
+pl 4 4 97756
+no 1 1 24439
+eg 3 3 31128
+az 2 2 48878
+za 3 3 73317
+br 1 1 24439
+ao 2 2 48878
+al 2 2 48878
+hk 5 18 5243992
+dk 1 5 65561
+ar 6 6 38706
+sc 2 2 6689
+tw 4 4 97756
+tz 1 1 24439
+lv 1 1 6330
+at 4 4 97756
+ro 5 5 98645
+by 2 2 48878
+gr 6 6 128525
+kz 5 5 122195
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 26
+bot[\s_+:,\.\;\/\\-] 180 25055709 20250226003622 0
+Sogou[\x20]web[\x20]spider/ 170 1076100 20250228232619 0
+Apache\-HttpClient/ 60 379800 20250215103000 0
+Googlebot/ 59 440999 20250228000333 0
+bingbot/ 58 966534 20250226233109 0
+AhrefsBot/ 32 393452 20250226181100 0
+baidu 25 393394 20250226111252 0
+no_user_agent 21 513219 20250228203055 0
+spider 18 213531 20250226051620 0
+crawl 13 147675 20250227013216 0
+Baiduspider- 12 4148556 20250228001501 0
+SemrushBot/ 11 54984 20250223200238 0
+(firefox/)([0-9]\.|[0-1][0]\.) 8 141185 20250222193016 0
+MJ12bot/ 7 26926 20250220041632 0
+CCBot/ 5 27074 20250213145259 0
+Baiduspider/ 5 31650 20250228001459 0
+Go\-http\-client/ 4 59231 20250209045303 0
+SeznamBot/ 4 12660 20250228144638 0
+fetcher 3 60042 20250225061027 0
+SurdotlyBot/ 3 18990 20250228063747 0
+curl 3 12660 20250215081641 0
+BLEXBot/ 2 12660 20250214103513 0
+facebookexternalhit/ 2 48878 20250206104300 0
+link 1 6330 20250201043918 0
+Barkrowler 1 6330 20250223041330 0
+survey 1 24439 20250203134216 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 7
+php 96 720897 0 0
+html 2537 45191875 0 0
+css 184 922154 0 0
+woff2 116 4170376 0 0
+md 1 457 0 0
+jpg 37 86332626 0 0
+js 237 4179459 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 27
+macosx6 2 2
+macosx11 1 1
+linux 102 64
+win8 21 21
+macosx14 1 1
+Unknown 105 68
+macosx 20 20
+android11 53 9
+unix 1 1
+win2000 4 4
+ios_iphone 658 587
+win7 131 131
+androidoreo 9 1
+linuxubuntu 25 25
+android 68 28
+ios_ipad 1 0
+macosx15 206 111
+macosx7 2 2
+win2003 1 1
+winxp 6 6
+win10 1608 1523
+androidnougat 5 5
+macosx13 3 3
+android10 58 19
+macosx9 4 4
+win8.1 110 110
+macos12 3 3
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 132
+chrome91.0.4472.101 53 9
+chrome132.0.6834.122 21 8
+chrome57.0.2987.108 9 1
+chrome62.0.2534.33 1 1
+opera54.0.2952.64 1 1
+firefox123.0 6 2
+w3m 1 1
+chrome12.0.742.112 1 1
+chrome103.0.5042.0 15 15
+chrome106.0.0.0 3 3
+chrome76.0.3809.100 1 1
+chrome63.0.3239.84 4 4
+chrome80.0.3987.162 1 1
+safari17.3.1 1 0
+opera89.0.4447.51 16 16
+chrome116.0.0.0 2 2
+chrome58.0.3029.110 14 14
+safari18.0.1 1 0
+chrome63.0.3239.132 1 1
+firefox48.0 44 18
+chrome89.0.4389.105 49 15
+chrome116.0.5845.96 1 1
+firefox133. 1 1
+chrome67.0.3396.79 1 1
+firefox26.0 4 4
+chrome130.0.6723.102 1 0
+chrome100.0.8605.813 1 1
+chrome4.0.219.6 1 1
+chrome91.0.4472.124 6 1
+chrome120.0.0.0 5 1
+chrome130.0.0.0 428 427
+chrome83.0.4103.61 2 2
+firefox79.0 2 2
+chrome126.0.0.0 1 1
+firefox71.0 1 1
+safari 5 3
+chrome99.0.4844.51 19 6
+firefox106.0 2 2
+opera70.0.3728.95 1 1
+chrome67.0.3396.99 2 2
+chrome80.0.3987.116 1 1
+chrome107.0.0.0 2 2
+chrome100.0.4896.127 7 7
+safari18.1 1 0
+chrome19.0.1084.46 2 2
+chrome124.0.0.0 4 4
+safari4.0.5 1 1
+chrome71.0.2623.112 1 1
+chrome15.0.874.54 1 1
+safari18.1.1 3 2
+chrome60.0.3112.113 1 1
+chrome69.0.3497.100 2 2
+chrome133.0.0.0 38 12
+chrome24.0.1290.1 1 1
+chrome48.0.2564.116 3 3
+edge44 7 7
+chrome11.0.661.0 1 1
+chrome47.0.2526.106 1 1
+firefox114.0 20 20
+chrome113.0.0.0 2 2
+chrome103.0.5060.66 53 53
+chrome66.0.3359.117 6 6
+firefox45.0 1 1
+chrome114.0.0.0 70 70
+chrome103.0.0.0 187 187
+firefox75.0 1 1
+safari16.6 34 7
+chrome86.0.4240.75 11 11
+chrome78.0.3904.108 4 4
+chrome125.0.0.0 2 2
+chrome83.0.4103.97 8 8
+chrome28.0.1467.0 1 1
+chrome78.0.3904.62 1 1
+chrome122.0.0.0 8 4
+iphone 45 10
+safari17.6 1 1
+firefox35.0 2 2
+firefox123 1 1
+chrome74.0.3729.169 28 28
+firefox126.0 12 12
+firefox22.0 2 2
+chrome91.0.4472.114 8 8
+chrome79.0.3945.88 60 21
+chrome132.0.0.0 38 12
+chrome68.0.3440.84 2 2
+firefox125.0.1 1 1
+chrome87.0.4280.88 4 4
+firefox103.0 1 1
+firefox115.0 1 1
+chrome104.0.5112.79 17 6
+firefox129.0 1 1
+chrome115.0.0.0 1 1
+chrome89.0.4389.114 3 3
+chrome80.0.3987.132 52 8
+chrome5.0.375.126 1 1
+chrome85.0.4183.121 1 1
+safari17.0.1 1 0
+safari7.0.6 2 2
+chrome103.0.5060.114 77 77
+chrome131.0.6778.87 20 9
+safari17.0 6 2
+chrome100.0.4896.75 11 11
+firefox118.0 2 2
+chrome75.0.3770.100 24 24
+Unknown 50 26
+firefox73.0 2 2
+chrome105.0.0.0 4 4
+chrome94.0.4606.81 15 15
+chrome118.0.0.0 4 4
+chrome81.0.4044.92 14 1
+chrome129.0.0.0 219 219
+chrome121.0.0.0 7 4
+chrome103.0.5060.134 15 15
+chrome13.0.782.20 1 1
+chrome108.0.0.0 57 57
+chrome131.0.0.0 470 465
+chrome70.0.3538.110 2 2
+safari13.0.3 562 562
+safari15.4 5 5
+chrome80.0.3987.149 1 1
+chrome76.0.3809.132 1 1
+firefox110.0 1 1
+chrome28.0.1500.72 1 1
+firefox38.0 4 4
+netscape5.0 6 6
+chrome60.0.3112.107 5 5
+chrome103.0.5060.53 38 38
+mozilla 58 45
+chrome109.0.0.0 19 6
+safari17.5 2 2
+chrome100.0.4896.60 4 4
+chrome14.0.825.0 1 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 14
+python-requests/2.32.3 20250226012143
+python-requests/2.25.1 20250221042458
+Mozilla/5.0_(compatible;_ips-agent) 20250209062858
+Mozilla/5.0 20250214071833
+python-requests/2.27.1 20250201020009
+Embarcadero_URI_Client/1.0 20250228123447
+Mozilla/5.0_(compatible;_CensysInspect/1.1;__https://about.censys.io/) 20250216023649
+Mozilla/5.0_(compatible;_Dataprovider.com) 20250227014840
+Mozilla/5.0_(compatible) 20250228211610
+Mozilla/5.0_Firefox/35.0 20250212081350
+w3m/0.5.3_git20230121 20250208134945
+Mozilla/5.0_(compatible;_InternetMeasurement/1.0;__https://internet-measurement.com/) 20250225213038
+Grammarly/1.0_(http://www.grammarly.com) 20250228101540
+python-httpx/0.28.1 20250227094903
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 6
+Embarcadero_URI_Client/1.0 20250228123447
+python-requests/2.27.1 20250201020009
+python-requests/2.32.3 20250226012143
+python-requests/2.25.1 20250221042458
+python-httpx/0.28.1 20250227094903
+Grammarly/1.0_(http://www.grammarly.com) 20250228101540
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 813 870
+From1 10 10
+From2 11 16
+From3 454 454
+From4 1462 1858
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 4
+www_google_com 4 9
+www_google_fr 1 1
+baidu 5 5
+www_google_ru 1 1
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 10
+https://t.me/ostanovkaschetchikov 127 127
+http://pureheatent.com 124 124
+http://www.pureheatent.com 107 107
+https://t.me/schetchikiplomba 34 34
+https://gaz-elektro-ekonom.ru 30 30
+https://stop-schet.ru 12 12
+https://dzen.ru/id/66e709a09494bc23ba047c1c 10 10
+https://l.instagram.com 4 4
+http://fnwmh.com 4 4
+https://gas73.ru/products.html 2 2
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 2
+404 1576 2034459
+101 23 0
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 503
+/.well-known/install.php 1 -
+/alfanew.php 2 -
+/wp-admin/css/colors/index.php 2 -
+/.well-known/acme-challenge/cloud.php 4 -
+/wp-content/plugins/wp-conflg.php 2 -
+/images/lightgallery/vimeo-play.png 4 -
+/404.php 11 -
+/apple-touch-icon-180x180.png 1 http://pureheatentertainment.com
+/wp-content/plugins/seoplugins/db.php 2 -
+/wp-content/mah.php 2 -
+/lock.php 2 -
+/libraries/phpmailer/updates.php 2 -
+/sitemap.txt 1 -
+/wp-includes/sodium_compat/src/Core32/Curve25519/Ge/Core32.php 1 -
+/wp-content/plugins/seoplugins/mar.php 2 -
+/wp-admin/js/ 1 -
+/about/function.php 2 -
+/backup 23 -
+/mstile-70x70.png 1 http://pureheatentertainment.com
+/.env 2 -
+/2020/wp-includes/wlwmanifest.xml 1 -
+/wp-includes/certificates/ 1 -
+/wp-content/plugins/background-image-cropper/ups.php 1 -
+/wp-includes/assets/ 1 -
+/wp-admin/images/xmrlpc.php 2 -
+/geju.php 1 -
+/wp-includes/pomo/ 1 -
+/wp-content/themes/wp-avatar/admin/uploadify/uploadify.css 1 -
+/wp-content/blogs.dir/about.php 2 -
+/wp-content/uploads/autoload_classmap.php 1 -
+/.ftp-config.json 1 -
+/16.php 1 http://pureheatentertainment.com/16.php
+/wp-includes/images/ 1 -
+/.well-known/acme-challenge/admin.php 2 -
+/img/ 2 -
+//bitrix/admin/htmleditor2/aipkey.php 1 www.google.com
+/tiny.php 4 -
+/adminfuns.php7 2 -
+/.well-known/pki-validation/cloud.php 2 -
+/randkeyword.php 11 -
+/wp-admin/network/ 1 -
+/wp-content/banners/about.php 2 -
+/wp-admin/maint//links.php 1 -
+/blog 2 www.google.com
+/tel:9175479886 3 https://www.google.com/
+/system_log.php 1 http://pureheatentertainment.com/system_log.php
+/ioxi002.php 1 -
+/403.php 2 -
+/include/ckeditor/images/addon.gif 1 http://pureheatentertainment.com/include/ckeditor/images/addon.gif
+/wp-includes/repeater.php 2 -
+/wp-content/upgrade-temp-backup/about.php 2 -
+/wp-content/themes/photocrati-theme/admin/scripts/scripts-update.php 1 -
+/system/logs/error.txt 1 -
+/wp-content/about.php 3 -
+/engines.php 1 http://pureheatentertainment.com/engines.php
+/mstile-310x310.png 1 http://pureheatentertainment.com
+/libraries/vendor/updates.php 2 -
+/sitemap_index.xml 2 -
+/bc 22 -
+/wp-content/themes/lightspeed/framework/_scripts/valums_uploader/php.php 1 -
+/plus/img/df_dedetitle.gif 1 http://pureheatentertainment.com/plus/img/df_dedetitle.gif
+/wp-admin/css/colors/blue/xmrlpc.php 2 -
+/klematis.jpg 41 -
+/js/'+g+' 4 -
+/wp-admin/includes/xmrlpc.php 2 -
+/images/xmrlpc.php 2 -
+/berlin.php 2 -
+/.well-known/security.txt 1 -
+/wp-admin/includes/about.php 4 -
+/x/index.php 2 -
+/xmrlpc.php 2 -
+/wp-content/plugins/fix/ 1 -
+/wp-atom.php 2 -
+/bs1.php 3 -
+/wp-content/uploads/2022/09/ 1 -
+/home 22 -
+/wp-admin/includes/ 14 -
+/wp-admin/maint/about.php 1 -
+/wp-includes/js/ 5 -
+//inputs.php 2 www.google.com
+/web/wp-includes/wlwmanifest.xml 3 -
+/admin/function.php 1 -
+/wordpress 25 -
+/img/xmrlpc.php 2 -
+/wp-content/plugins/revslider/includes/external/page/index.php 3 -
+/makeasmtp.php 1 -
+/go.php 1 -
+/wp-json/wp/v2/users/ 1 -
+/wp-admin/network/xmrlpc.php 2 -
+/wp-admin/css/colors/cloud.php 2 -
+/wp-admin/css/about.php 2 -
+/main 23 -
+/wp-includes/about.php 2 -
+/wp-content/ 10 -
+/blog/wp-includes/wlwmanifest.xml 3 -
+/wp-content/uploads/wpr-addons/forms/ 1 -
+/favicon-32x32.png 1 http://pureheatentertainment.com
+/css/owl.video.play.png 4 -
+/assets/admin/bower_components/jquery.filer/php/readme.txt 1 -
+/wp-content/uploads/ 9 -
+/files/ 1 -
+/include/ckeditor/plugins/smiley/images/angel_smile.gif 1 http://pureheatentertainment.com/include/ckeditor/plugins/smiley/images/angel_smile.gif
+/js/ 4 -
+/wp-includes/style-engine/about.php 2 -
+/wp-includes/style-engine/makeasmtp.php 1 -
+/wp-content/themes/u-design/scripts/admin/uploadify/uploadify.css 1 -
+/assets/img/ 1 -
+/wp-admin/ 7 -
+/apple-touch-icon-152x152.png 1 http://pureheatentertainment.com
+/plugin.php 6 -
+/wp-admin/includes/nav.php 1 -
+//userfuns.php 2 www.google.com
+/menu.php 3 -
+/js/'+h+' 4 -
+/plugins/jquery.filer/php/readme.txt 1 -
+/.well-known/pki-validation/index.php 1 -
+/wp-mail.php 2 -
+/test/ 2 -
+/wp-content/themes/seotheme/mar.php 4 -
+/4.php 1 http://pureheatentertainment.com/4.php
+/wp-includes/ID3/ 4 -
+/wp-content/plugins/seoo/wsoyanz1.php 2 -
+/wp-content/uploads/elementor/ 1 -
+/wp-admin/css/autoload_classmap.php 1 -
+/wp-content/languages/about.php 2 -
+/wp-info.php 1 -
+/wp-content/plugins/wp-file-upload/wfu_file_downloader.php 1 -
+/pureheatentertainment 1 www.google.com
+/chosen.php 4 -
+/wp-admin/includes/cloud.php 2 -
+/wp-admin/dropdown.php 2 -
+/.tmb/ 1 -
+/wp/wp-includes/wlwmanifest.xml 3 -
+/simple.php 1 -
+/wp-admin/images/cloud.php 2 -
+/wp-includes/block-patterns/about.php 2 -
+/cgi-bin/cgi-bin/cache.php 1 -
+/wp-includes/js/jquery/jquery.js 16 -
+/links.php 1 -
+/2018/wp-includes/wlwmanifest.xml 2 -
+/css/xmrlpc.php 2 -
+/wp-includes/fonts/about.php 1 -
+/soda.php 1 http://pureheatentertainment.com/soda.php
+/member/templets/images/icon1.gif 1 http://pureheatentertainment.com/member/templets/images/icon1.gif
+/cgi-bin/cloud.php 2 -
+/wp-content/plugins/seoo/wsoyanz.php 2 -
+/about.php 6 -
+/wp-admin/css/index.php 3 -
+/wp-includes/pomo/autoload_classmap.php 1 -
+//classfuns.php 1 www.google.com
+/.well-known/pki-validation/xmrlpc.php 2 -
+/js/'+a(this).attr(e.core.s.exThumbImage)+' 4 -
+/site/wp-includes/wlwmanifest.xml 3 -
+/f3l.php 1 http://pureheatentertainment.com/f3l.php
+/.well-known/pki-validation/install.php 2 -
+/ftp-config.json 1 -
+/function.php 5 -
+/wp-includes/assets/winnner.php 1 -
+/vendor/phpunit/phpunit/phpunit.xsd 7 -
+/config.php 3 -
+/wp-content/plugins/essential-addons-for-elementor-lite/readme.txt 1 www.google.com
+/wp-admin/css/colors/coffee/xmrlpc.php 2 -
+/templates/hcapmaster_comps.php 2 -
+/wso.php 1 -
+/apple-touch-icon-144x144.png 2 http://pureheatentertainment.com
+/wp-includes/SimplePie/about.php 4 -
+/.well-known/ 15 -
+/checkbex.php 1 -
+/ 8 -
+/images/ 14 -
+/wp-content/themes/wp-classic/inc/index.php 1 -
+/media/system/js/core.js 16 -
+/cgi-bin/cgi-bin/about.php 1 -
+/wp-content/themes/famous/megaframe/megapanel/inc/functions.php 1 -
+/wp-content/plugins/not/includes/about.php 2 -
+/ads.txt 5 -
+/web.php 1 -
+/about.php7 2 -
+/adminer.php 3 -
+/wordpress/wp-includes/wlwmanifest.xml 3 -
+/dropdown.php 6 -
+/upload/upload.php 1 -
+/wp-admin/xmrlpc.php 2 -
+/wp-admin/network/cloud.php 2 -
+/bunzqfkd.php 1 www.google.com
+/wp-includes/js/tinymce/ 1 -
+/wp-admin/js/makeasmtp.php 1 -
+/.well-known/pki-validation/about.php 2 -
+/apple-touch-icon-120x120.png 1 http://pureheatentertainment.com
+/js/'+d+' 4 -
+/wp-admin/ajax-actions.php 2 -
+/wp-admin/images/Mhbgf.php 2 -
+/wp-includes/mah.php 1 -
+/wp-includes/SimplePie/autoload_classmap.php 1 -
+/wp-admin/js/widgets/cloud.php 3 -
+/css/load.php 2 -
+/wp-content/uploads/2023/05/404.php 4 -
+/wp-content/plugins/WordPressCore/include.php 2 -
+/wp-admin/admin-ajax.php 1 -
+/wp-includes/customize/about.php 2 -
+/wp-content/themes/pridmag/db.php 4 -
+/wp-admin/includes/links.php 1 -
+/wp-includes/Requests/Text/admin.php 2 -
+/validate.php 32 -
+/wp-content/plugins/wp-ver.php 4 www.google.com
+/assets/ 2 -
+/admin.php 7 -
+/wp-ver.php 2 https://www.google.com
+/public/plugins/Ueditor/dialogs/attachment/fileTypeImages/icon_psd.gif 1 http://pureheatentertainment.com/public/plugins/Ueditor/dialogs/attachment/fileTypeImages/icon_psd.gif
+/autoload_classmap.php 4 -
+/bk 22 -
+/.vscode/ftp-sync.json 1 -
+/slax.php 1 http://pureheatentertainment.com/slax.php
+/repeater.php 2 -
+/wp-login.php 14 -
+//wp-content/plugins/apikey/apikey.php 1 www.google.com
+/images/lightgallery/video-play.png 4 -
+/dir.php 2 -
+/css/ 5 -
+/wp-admin/js/widgets/xmrlpc.php 2 -
+/mah.php 3 -
+/wp-content/plugins/litespeed-cache/readme.txt 1 -
+/network.php 1 -
+/wp-admin/wp-add.php 1 http://www.google.com
+/wp-content/index.php 11 -
+/images/logo.png 4 -
+/wp-admin/repeater.php 2 -
+/public/plugins/ckeditor/images/spacer.gif 1 http://pureheatentertainment.com/public/plugins/ckeditor/images/spacer.gif
+/wp-admin/user/ 1 -
+/wp-admin/css/colors/ 1 -
+/alfacgiapi/perl.alfa 1 www.google.com
+/moon.php 3 -
+/wp-conflg.php 1 -
+/.well-known/acme-challenge/plugins.php 3 -
+/style.php 1 -
+/apple-touch-icon-72x72.png 1 http://pureheatentertainment.com
+/wp-includes/SimplePie/index.php 1 -
+/jquery.filer/php/readme.txt 1 -
+/wp-settings.php 2 -
+/public.php 1 http://pureheatentertainment.com/public.php
+/public/plugins/Ueditor/dialogs/attachment/images/alignicon.gif 1 http://pureheatentertainment.com/public/plugins/Ueditor/dialogs/attachment/images/alignicon.gif
+/wp-includes/Requests/ 1 -
+/wp-consar.php 2 -
+/robots.txt 152 -
+/wp-includes/rest-api/ 1 -
+/wp-includes/SimplePie/ 3 -
+/ws.php 4 -
+/wp-content/plugins/hellopress/wp_filemanager.php 1 -
+/wp-content/themes/photocrati/admin/scripts/scripts-update.php 1 -
+/install.php 5 -
+/wp-includes/ID3/about.php 2 -
+/cgi-bin/ 1 -
+/apple-touch-icon-76x76.png 1 http://pureheatentertainment.com
+/wp-admin/js/widgets/about.php7 2 -
+/.vscode/ftp-config.json 1 -
+/class.api.php 1 -
+//termps.php 2 www.google.com
+//wp-content/termps.php 1 www.google.com
+/js/'+a(this).find( 4 -
+/favicon-16x16.png 1 http://pureheatentertainment.com
+/wp-includes/IXR/links.php 1 -
+/options.php 3 -
+/avaa.php 2 -
+/sitemap.xml.gz 2 -
+/libraries/legacy/updates.php 2 -
+/apple-touch-icon-60x60.png 1 http://pureheatentertainment.com
+/wsoyanz.php 2 -
+/wp.php 5 -
+/sftp-config.json 2 -
+/.well-known/about.php 6 -
+/wp-2019.php 1 -
+/website/wp-includes/wlwmanifest.xml 3 -
+/gecko.php 1 http://pureheatentertainment.com/gecko.php
+/testing 1 -
+/wp-includes/customize/ 1 -
+/.vscode/sftp.json 2 -
+/js/'+e.core.s.dynamicEl[g].thumb+' 4 -
+/cloud.php 2 -
+/upload.php 1 -
+/cgi-bin/admin.php 1 -
+/wp-content/plugins/index.php 3 -
+//wp-includes/termps.php 1 www.google.com
+/wp-content/themes/travelscape/json.php 1 -
+/wp-includes/css/ 1 -
+/.svn 1 -
+/x.php 3 -
+/sitemap.xml 4 -
+/wp-admin/css/colors/xmrlpc.php 2 -
+/wp-content/themes/cameleon/includes/fileuploader/upload_handler.php 1 -
+/wp-plain.php 1 www.google.com
+/wp-content/themes/about.php 2 -
+/test/wp-includes/wlwmanifest.xml 3 -
+/xmlrpc.php 5 -
+/wp-includes/widgets/about.php 2 -
+/wp-add.php 2 http://www.google.com
+/documents/privacy_policy.html 1 -
+/default.php 1 -
+/thoms.php 2 www.google.com
+/wp-content/themes/ 2 -
+/old 24 -
+/wp-content/plugins/core/include.php 1 -
+/wp 25 -
+/wp-content/themes/too.php 1 -
+/wp-admin/install.php 1 -
+/wp-conf.php 12 -
+/wp-includes/fonts/ 1 -
+//thoms.php 2 www.google.com
+/.well-known/acme-challenge/install.php 2 -
+/wp-content/plugins/wp-theme-editor/include.php 2 -
+/atomlib.php 2 -
+/cache-compat.php 2 -
+/temp 1 www.google.com
+/wp-content/plugins/fix/as.php 1 -
+/wp-includes/install.php 2 -
+/wp-includes/block-patterns/autoload_classmap.php 1 -
+/humans.txt 1 -
+/wp-content/plugins/ 3 -
+/updates.php 2 -
+/g383er.php 1 http://pureheatentertainment.com/g383er.php
+/file.php 3 -
+/configuration.php 1 http://pureheatentertainment.com/configuration.php
+/alfa-rex2.php7 2 -
+/wp-includes/js/autoload_classmap.php 1 -
+/defaults.php 3 -
+/.well-known/pki-validation/shell.php 2 -
+/cgi-bin/xmrlpc.php 4 -
+//plugins/content/apismtp/apismtp.php 1 www.google.com
+/wp-includes/blocks/about.php 2 -
+/wp-content/plugins/awesome-coming-soon/come.php 2 -
+/wp-includes/class-wp-smtp-bar.php 1 -
+/css/cloud.php 2 -
+/wp-content/themes/konzept/includes/uploadify/uploadify.css 1 -
+/wp-includes/Text/ 1 -
+/wp-content/plugins/about.php 1 -
+/wp-includes/block-patterns/makeasmtp.php 1 -
+/yanz.php 2 -
+/1p.php 1 http://pureheatentertainment.com/1p.php
+/wp-content/themes/purevision/scripts/admin/uploadify/uploadify.css 1 -
+/wp-admin/user/xmrlpc.php 2 -
+/wp-includes/rest-api/about.php 2 -
+/wp-admin/css/colors/coffee/ 1 -
+/wp-admin/css/colors/coffee/cloud.php 2 -
+/wp-content/mu-plugins/ 1 -
+/wp-content/plugins/linkpreview/db.php 2 -
+/wp-admin/cloud.php 2 -
+/wp-includes/pomo/about.php 2 -
+/security.txt 1 -
+/.well-known/index.php 7 -
+/wp-admin/maint/maint/ajax-actions.php 2 -
+/assets/vendor/jquery.filer/php/readme.txt 1 -
+/assets/images/ 1 -
+/wp-includes/js/zxcvbn-async.min.js 1 -
+/wp2/wp-includes/wlwmanifest.xml 3 -
+/wp-content/gallery/about.php 2 -
+/wp-content/plugins/pwnd/pwnd.php 3 -
+/2019/wp-includes/wlwmanifest.xml 3 -
+/cgi-bin/about.php 2 -
+/.well-known/acme-challenge/license.php 1 -
+/wp-includes/widgets/autoload_classmap.php 1 -
+/test 2 www.google.com
+/sito/wp-includes/wlwmanifest.xml 3 -
+/wp1/wp-includes/wlwmanifest.xml 3 -
+/content.php 3 -
+/lv.php 3 -
+/news/wp-includes/wlwmanifest.xml 3 -
+/sites/default/files/ 7 binance.com
+/index/function.php 2 -
+/.sftp-config.json 1 -
+/wp-content/uploads/2020/09/ 1 -
+/wp-content/languages/ 4 -
+/wp-includes/ID3/links.php 1 -
+/wp-admin/js/about.php 4 -
+/wp-includes/widgets/ 1 -
+/wp-includes/images/about.php 2 -
+/wp-content/uploads/makeasmtp.php 1 -
+/wp-content/updraft/about.php 2 -
+/om.php 1 http://pureheatentertainment.com/om.php
+/admin/controller/extension/extension/ 7 binance.com
+/5.php 1 http://pureheatentertainment.com/5.php
+/images/lightgallery/loading.gif 4 -
+/wp-content/languages/index.php 2 -
+/ebs.php7 2 -
+/wp-content/wp-ver.php 1 https://www.google.com
+/wp-admin/images/index.php 5 -
+/wk.php 1 http://pureheatentertainment.com/wk.php
+/wp-content/plugins/fix/up.php 2 -
+/.well-known/acme-challenge/xmrlpc.php 2 -
+/wp-admin/images/autoload_classmap.php 1 -
+/wp-includes/fonts/links.php 1 -
+/uploads/ 9 -
+/ALFA_DATA/alfacgiapi/perl.alfa 1 www.google.com
+/ajax-actions.php 2 -
+/cms/wp-includes/wlwmanifest.xml 3 -
+/wp-trackback.php 1 -
+/admin-post.php 2 -
+/wp-admin/css/colors/blue/cloud.php 2 -
+/wp-includes/IXR/about.php 2 -
+/wp-includes/wlwmanifest.xml 3 -
+/bypass.php 2 -
+/wp-content/repeater.php 2 -
+/wp-content/install.php 1 -
+/1.php 1 -
+/test.php 3 -
+/img/cloud.php 2 -
+/hoot.php 1 -
+/new 24 -
+/.well-known/acme-challenge/index.php 12 -
+/7.php 1 http://pureheatentertainment.com/7.php
+/wp-content/plugins/plugin/ 1 -
+/wp-content/plugins/core-plugin/include.php 11 -
+/radio.php 3 -
+/images/about.php 2 -
+/shop/wp-includes/wlwmanifest.xml 3 -
+/themes.php 2 -
+/wp-content/upgrade/ 1 -
+/home/ 1 -
+/edit.php 2 -
+/wp-content/themes/cameleonthemeforest/includes/fileuploader/upload_handler.php 1 -
+/ftp-sync.json 1 -
+/index.html 3 -
+//wp-admin/termps.php 1 www.google.com
+/wp-content/plugins/Cache/Cache.php 2 -
+/wp-content/admin.php 1 -
+/wp-admin/maint/ 4 -
+/wp-content/plugins/pwnd/ 1 -
+/wp-p.php7 2 -
+/wp-content/themes/qualifire/scripts/admin/uploadify/uploadify.css 1 -
+/.well-known/acme-challenge/upfile.php 1 -
+/images/lightgallery/youtube-play.png 4 -
+/logo.php 1 http://pureheatentertainment.com/logo.php
+/sitemaps.xml 2 -
+/wp-includes/IXR/ 1 -
+/img/about.php 2 -
+/apple-touch-icon-57x57.png 1 http://pureheatentertainment.com
+/wp-content/themes/holding_pattern/admin/options-tab-sample.txt 1 -
+/wp-admin/images/links.php 1 -
+/wp-ldd.php 2 http://www.google.com
+/apple-touch-icon-precomposed.png 1 http://pureheatentertainment.com
+/index.php 1 -
+/apps/admin/view/default/layui/images/face/11.gif 1 http://pureheatentertainment.com/apps/admin/view/default/layui/images/face/11.gif
+/wp-admin/js/index.php 2 -
+/.well-known/pki-validation/ 6 -
+/archivarix.cms.php 1 http://pureheatentertainment.com/archivarix.cms.php
+/wp-content/upgrade/links.php 1 -
+/media/wp-includes/wlwmanifest.xml 2 -
+/wp-includes.bak/html-api/about.php 2 -
+/wp-includes/rest-api/search/makeasmtp.php 1 -
+/wp-signup.php 1 -
+/.ftp-sync.json 1 -
+/apple-touch-icon.png 1 http://pureheatentertainment.com
+/wp-content/themes/theagency/includes/uploadify/uploadify.css 1 -
+/wp-includes/certificates/makeasmtp.php 1 -
+/wp-includes/Requests/about.php 2 -
+/wp-content/plugins/simple/simple.php 2 -
+/classwithtostring.php 2 -
+/alfanew2.php7 2 -
+/components/ 1 -
+/modules/mod_simplefileuploadv1.3/elements/ 1 -
+/wp-admin/wp-ldd.php 1 http://www.google.com
+/contact.php 1 -
+/ws.php7 2 -
+/css/index.php 4 -
+/mstile-144x144.png 1 http://pureheatentertainment.com
+/alfanew.php7 2 -
+/wp-content/themes/photocrati-theme-v4/admin/scripts/scripts-update.php 1 -
+/wp-content/plugins/jalobola/install.php 1 http://pureheatentertainment.com
+/wp-content/uploads/index.php 2 -
+/wp-content/themes/seotheme/db.php 3 -
+/wp-content/themes/aahana/json.php 2 -
+/images/images/cache.php 1 -
+/wp-admin/css/colors/ectoplasm/links.php 1 -
+/wp-admin/maint/index.php 12 -
+/wp-admin/images/ 4 -
+/wp-content/themes/nuance/functions/jwpanel/scripts/valums_uploader/php.php 1 -
+/wp-includes/sitemaps/autoload_classmap.php 1 -
+/wp-content/themes/sketch/404.php 2 -
+/cong.php 2 -
+/system/logs/error.log 1 -
+/wp-content/themes/clockstone/style.css 1 -
+/wp-admin/css/makeasmtp.php 1 -
+/wp-admin/user/cloud.php 2 -
+/wp-content/updates.php 2 -
+/wp-content/themes/photocrati-theme-v4.07/admin/scripts/scripts-update.php 1 -
+/mstile-150x150.png 1 http://pureheatentertainment.com
+/.well-known/acme-challenge/ 10 -
+/wordpress/ 1 -
+/wp-includes/css/index.php 1 -
+/wp-admin/images/about.php 2 -
+/images/cloud.php 2 -
+/userfuns.php 1 -
+/wp-admin/css/colors/blue/ 1 -
+/alfa-rex.php7 2 -
+/upload/ 2 -
+//tempfuns.php 2 www.google.com
+/wp-includes/ 11 -
+/wp-includes/theme-compat/ 1 -
+/wp-admin/network/index.php 9 -
+/wp-includes/Text/about.php 2 -
+/xp.php 1 -
+/f3.php 1 http://pureheatentertainment.com/f3.php
+/wp-admin/css/ 9 -
+/wp-includes/js/jcrop/Jcrop.php 1 -
+/assets/plugins/jquery.filer/php/readme.txt 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 855
+37.113.63.82 128 128 3128192 20250227102119
+94.181.187.75 58 58 1417462 20250208074412
+93.183.94.206 54 54 1319706 20250228125233
+84.54.44.30 54 54 1319706 20250226210922
+178.20.46.206 54 54 1319706 20250225052932
+195.2.76.117 52 52 1270828 20250228095550
+195.2.75.64 52 52 1270828 20250227041128
+84.54.47.190 38 38 928682 20250227100410
+195.2.76.183 38 38 928682 20250228230457
+195.2.84.178 38 38 928682 20250227012842
+93.183.93.32 38 38 928682 20250227183537
+62.113.113.106 36 36 879804 20250228224458
+62.113.115.161 36 36 879804 20250227165940
+94.103.88.177 36 36 879804 20250227105002
+83.217.213.120 32 32 782048 20250212113637
+94.181.148.185 32 32 782048 20250211065958
+62.113.113.162 32 32 782048 20250228224844
+195.2.85.110 30 30 733170 20250228224108
+46.148.206.226 24 24 586536 20250227220317
+94.103.91.198 22 22 537658 20250228113707
+178.20.40.59 17 17 415463 20250225003745
+92.255.85.164 16 16 391024 20250221022122
+93.183.92.77 16 16 391024 20250226140642
+37.113.53.18 16 16 391024 20250228213356
+212.28.185.254 16 16 53512 20250225144104
+46.8.155.252 1 1 24439 20250210104604
+170.106.84.136 2 2 12660 20250224095204
+77.51.7.170 2 2 48878 20250226002414
+43.153.119.119 1 1 6330 20250227052631
+220.167.89.46 2 2 48878 20250209145617
+116.179.33.208 0 1 48251 
+185.247.137.182 1 1 6330 20250225210941
+43.159.141.150 1 1 6330 20250220044614
+113.165.147.154 3 3 12489 20250215011315
+217.114.43.197 1 6 95085 20250214093927
+216.131.109.246 2 2 48878 20250212063248
+124.156.179.141 2 2 12660 20250224053652
+69.176.89.137 1 1 6330 20250224191906
+43.134.141.244 3 3 18990 20250221151844
+43.135.185.59 2 2 12660 20250223173951
+182.42.105.85 6 6 37980 20250228012758
+125.24.129.47 2 2 48878 20250208142649
+43.159.148.221 1 1 6330 20250207100202
+185.220.101.23 4 4 62233 20250223135800
+43.157.201.184 2 2 10619 20250226185035
+178.20.45.128 10 10 244390 20250212123503
+43.157.158.178 2 2 12660 20250226114928
+188.162.14.68 2 2 48878 20250218171242
+164.92.192.95 1 1 6330 20250219193123
+158.69.25.39 4 4 25320 20250228192459
+94.247.172.129 2 2 12660 20250210091838
+188.34.178.39 4 4 97756 20250227100133
+91.201.113.132 2 2 48878 20250225191619
+95.165.28.205 4 4 62233 20250220233242
+120.71.59.24 5 5 31650 20250221013327
+43.134.170.46 1 1 6330 20250204095738
+188.130.128.146 2 2 48878 20250228034056
+43.130.39.254 1 1 6330 20250207102949
+43.153.79.218 1 1 6330 20250225114805
+185.220.100.243 4 4 62233 20250216023050
+182.44.8.254 7 7 44310 20250226133839
+174.138.43.88 1 1 6330 20250207133712
+43.157.95.239 2 2 12660 20250228204646
+49.51.195.195 1 1 6330 20250206115319
+77.51.28.155 2 2 48878 20250227142734
+116.179.33.204 0 1 29524 
+188.34.158.12 3 3 73317 20250226082931
+43.159.140.236 1 1 4289 20250228002644
+116.179.33.135 0 1 48251 
+149.50.222.8 2 2 6689 20250222003643
+170.106.180.153 1 1 6330 20250206112001
+188.166.234.113 1 1 6330 20250221082445
+43.135.130.202 2 2 12660 20250217235053
+64.246.64.137 1 1 24439 20250220004407
+209.38.101.118 1 1 6330 20250211115023
+47.82.9.97 1 1 6330 20250212102051
+49.51.243.95 1 1 6330 20250221021734
+85.193.65.155 2 2 6689 20250202050728
+170.106.197.109 1 1 6330 20250226112533
+220.181.51.92 2 2 12660 20250228052447
+142.179.30.85 1 1 24439 20250226230311
+49.51.72.236 1 1 6330 20250225014002
+109.194.243.110 1 1 24439 20250206202125
+185.147.214.5 2 2 48878 20250223192513
+103.136.220.51 1 5 42218 20250212195219
+178.159.37.55 2 2 48878 20250207102341
+43.155.138.79 2 2 12660 20250208152046
+94.158.190.9 2 2 48878 20250214211845
+176.67.86.248 2 2 48878 20250222033415
+185.244.182.178 2 2 48878 20250224200357
+69.176.90.27 1 1 6330 20250224042641
+37.139.53.198 1 1 5800 20250209043843
+64.227.72.134 1 1 6330 20250225122840
+43.157.150.69 3 3 18990 20250225224919
+69.176.90.152 1 1 6330 20250226071851
+194.5.53.130 1 1 24439 20250205035059
+182.44.12.37 8 8 50640 20250227124614
+43.135.186.135 2 2 2096 20250220085706
+150.109.13.194 1 1 6330 20250209121156
+43.130.57.76 2 2 12660 20250208122217
+196.247.40.107 2 2 6689 20250205174102
+91.204.150.99 2 2 48878 20250214152816
+117.62.235.53 12 12 75960 20250228095054
+77.232.40.204 2 2 48878 20250226205221
+43.157.207.78 2 2 12660 20250228183138
+205.169.39.27 1 1 6330 20250203072348
+23.94.21.37 1 1 24439 20250206113403
+43.130.31.17 2 2 12660 20250226053640
+38.97.116.244 7 18 342056 20250227032139
+52.138.251.163 1 1 0 20250225123142
+116.179.33.149 0 1 3349 
+89.163.151.68 2 2 48878 20250220205841
+196.251.81.154 1 1 24439 20250228124009
+212.91.196.248 4 4 97756 20250214193921
+188.34.160.123 2 13 201936 20250226045016
+170.106.192.208 1 1 6330 20250224035255
+139.59.46.165 1 1 6330 20250201075111
+35.87.23.125 2 2 0 20250221013125
+178.62.223.41 1 1 6330 20250213110844
+167.253.48.95 1 1 5800 20250206202041
+213.16.172.134 1 1 24439 20250228225715
+222.79.103.59 4 4 25320 20250226204930
+37.28.156.246 1 1 24439 20250204145720
+109.237.98.227 8 8 195512 20250226200944
+43.130.57.46 3 3 18990 20250226211017
+198.211.97.207 1 1 6330 20250218233118
+205.185.193.120 2 2 48878 20250213221127
+43.157.250.180 3 3 18990 20250228092129
+35.94.238.56 6 19 5321152 20250211121542
+71.18.255.19 0 1 8638 
+209.121.189.71 1 5 65561 20250221041653
+43.153.104.196 2 2 7378 20250223131819
+43.131.39.179 1 1 6330 20250209133103
+178.213.4.33 1 1 24439 20250214090855
+43.135.172.89 1 1 6330 20250207141332
+171.238.62.2 2 2 48878 20250219222649
+185.245.104.241 1 1 24439 20250225164341
+172.241.238.148 2 2 6330 20250208164624
+172.233.14.116 3 3 73317 20250213063410
+125.87.85.217 6 19 5321152 20250224022320
+49.51.252.146 1 1 4289 20250209121941
+188.34.164.89 2 2 48878 20250228121501
+164.92.185.38 1 1 6330 20250228211610
+94.102.55.18 2 2 12660 20250215165108
+138.199.43.18 2 2 6689 20250218064514
+116.179.33.75 0 1 3349 
+84.247.181.144 1 1 24439 20250214073728
+88.198.207.237 1 1 24439 20250211074021
+124.226.222.66 7 7 44310 20250227105520
+34.204.40.22 5 5 122195 20250218025329
+43.152.72.247 2 2 12660 20250205172622
+182.42.104.32 3 3 18990 20250217184140
+170.199.228.3 2 2 6689 20250228135420
+191.101.217.135 2 2 48878 20250207012054
+43.167.232.38 1 1 6330 20250224074913
+49.51.36.179 1 1 6330 20250226094441
+157.173.122.176 1 1 6330 20250225131906
+3.95.65.92 2 2 0 20250210141459
+43.159.152.184 2 2 12660 20250224152923
+182.44.67.97 5 5 31650 20250225142442
+43.157.149.188 2 2 12660 20250228221648
+185.194.178.65 1 1 24439 20250207121229
+199.244.88.226 1 1 6330 20250222154310
+141.138.208.43 1 1 6330 20250206061541
+34.60.75.255 1 1 6330 20250208191158
+111.172.249.49 3 3 18990 20250218042346
+43.159.149.56 3 3 18990 20250227131548
+113.141.91.58 1 1 6330 20250218171417
+54.224.18.248 1 1 6330 20250210192710
+49.51.47.100 2 2 12660 20250209120240
+192.42.116.198 1 1 6330 20250205111327
+217.28.77.168 1 1 24439 20250207201156
+170.106.179.68 2 2 12660 20250224172038
+154.7.230.211 2 2 6689 20250219140652
+43.155.136.16 1 1 6330 20250201111625
+193.233.210.94 1 1 5800 20250203192425
+43.157.142.101 1 1 6330 20250221170245
+151.0.18.160 3 3 73317 20250220001300
+104.234.32.34 1 1 24439 20250205060137
+49.51.243.156 1 1 6330 20250222152059
+213.193.2.22 4 4 97756 20250217033615
+148.72.140.6 1 1 5800 20250220190243
+84.51.113.98 2 2 48878 20250203093606
+69.16.157.192 6 6 146634 20250228134219
+176.226.174.237 1 1 24439 20250210225305
+185.108.106.250 2 2 48878 20250218213523
+109.172.196.173 3 3 73317 20250207112730
+193.106.249.106 1 1 5800 20250206133107
+170.106.180.246 2 2 12660 20250207203841
+185.220.100.240 1 1 5800 20250225165629
+188.143.244.134 1 1 6330 20250205150021
+43.153.102.138 1 1 6330 20250216080058
+45.156.128.64 1 1 6330 20250210014518
+43.130.47.33 1 1 6330 20250207172412
+43.135.133.241 1 1 6330 20250210141915
+125.75.66.97 5 5 31650 20250228045757
+46.8.22.183 2 2 48878 20250207100754
+47.82.10.194 1 1 6330 20250220173110
+95.73.220.71 2 2 48878 20250219004431
+178.20.46.220 2 2 48878 20250213151841
+45.15.73.217 2 2 48878 20250225013637
+23.20.127.180 1 1 6330 20250224193131
+43.159.145.153 2 2 12660 20250228005753
+94.156.166.43 3 3 73317 20250208083636
+192.36.119.194 1 1 6330 20250206231626
+43.130.16.212 1 1 6330 20250207094926
+220.181.51.90 2 2 12660 20250210062622
+194.5.53.117 1 1 24439 20250205035509
+188.34.154.242 3 3 73317 20250228210030
+176.67.82.120 2 2 48878 20250227171622
+101.33.66.34 3 3 18990 20250228104739
+157.35.46.177 11 24 5518184 20250205013226
+43.131.249.153 1 1 6330 20250206160156
+85.234.58.141 6 6 146634 20250226132416
+81.88.147.235 3 3 73317 20250205161851
+3.101.154.57 2 2 12660 20250213005956
+129.226.93.214 2 2 12660 20250226181506
+171.39.22.70 7 20 5362208 20250205002329
+199.45.154.133 1 1 6330 20250211205357
+188.240.103.206 2 2 48878 20250220211617
+49.51.33.159 2 2 12660 20250220233533
+206.168.34.218 1 1 6330 20250216023649
+64.181.217.142 4 4 25320 20250223095151
+188.143.244.135 10 10 63300 20250225134135
+116.202.29.41 1 1 24439 20250215115243
+185.147.125.23 8 8 195512 20250228021858
+43.153.71.12 2 2 12660 20250223072151
+185.220.101.44 4 4 62233 20250227184458
+217.114.0.119 4 4 97756 20250216091529
+71.18.255.34 0 3 59236 
+43.134.190.89 1 1 6330 20250207202555
+185.173.37.210 2 2 48878 20250226160039
+43.135.133.194 4 4 25320 20250222195611
+3.80.25.12 1 1 0 20250206075332
+1.231.27.15 2 2 48878 20250222162526
+139.59.177.211 4 4 17997 20250208010055
+149.56.150.187 7 20 5362208 20250227014840
+43.157.53.115 1 1 6330 20250221163911
+37.60.255.55 7 19 222003 20250225063032
+88.201.253.140 4 4 97756 20250223020237
+185.174.156.120 2 2 48878 20250206203903
+89.56.57.47 1 1 6330 20250221062551
+151.0.34.67 6 6 146634 20250211070748
+148.113.171.209 6 6 27963 20250207013708
+149.56.150.191 5 5 86672 20250227014813
+185.48.55.167 2 2 6689 20250214163055
+185.62.86.174 2 2 48878 20250217205322
+165.154.227.94 2 2 48878 20250228123447
+188.34.157.147 2 2 48878 20250217052147
+96.9.213.132 1 1 24439 20250201081550
+43.128.100.220 1 1 6330 20250209110406
+103.57.225.2 5 18 5243992 20250223212257
+188.34.158.15 4 4 97756 20250224004518
+34.171.194.55 2 2 0 20250225011711
+47.82.10.64 1 1 6330 20250202165605
+107.22.155.226 1 1 6330 20250224231934
+173.239.236.96 1 1 5800 20250221184342
+154.21.239.233 2 2 6689 20250211145831
+172.110.146.57 2 2 6689 20250223175250
+43.166.134.47 1 1 6330 20250227104837
+72.53.233.9 1 1 24439 20250215002745
+178.217.99.17 6 6 146634 20250222022435
+43.133.253.253 1 1 6330 20250220052308
+176.103.58.133 6 6 146634 20250216105536
+43.128.149.102 2 2 12660 20250227234430
+91.242.228.213 1 1 5800 20250221012941
+191.96.150.243 2 2 48878 20250202064413
+24.108.160.118 2 2 48878 20250222150558
+125.94.144.102 9 9 56970 20250228194847
+178.255.47.159 3 3 73317 20250211112421
+43.159.135.203 1 1 6330 20250228021458
+43.157.22.57 1 1 6330 20250228014030
+103.137.24.79 1 1 5800 20250219181539
+49.51.245.241 2 2 12660 20250227032426
+31.129.147.102 2 2 48878 20250213020459
+184.178.172.3 2 2 48878 20250215043615
+43.130.9.111 3 3 13708 20250228003701
+192.42.116.195 1 1 889 20250225165630
+116.179.33.142 1 2 81449 20250210062625
+139.171.55.118 1 1 5800 20250223161104
+14.215.163.132 6 6 37980 20250223171645
+121.237.36.30 1 1 6330 20250225191544
+79.127.148.165 1 1 6330 20250212030042
+43.159.136.201 1 1 6330 20250223112540
+103.76.174.245 1 1 6330 20250211205938
+41.59.100.66 1 1 24439 20250209081636
+198.54.132.134 3 3 73317 20250228125118
+37.139.53.124 3 3 73317 20250223181633
+68.183.64.36 1 1 6330 20250201113306
+123.6.49.50 2 4 112912 20250228030714
+92.255.57.39 14 14 342146 20250224064348
+134.122.101.72 1 1 6330 20250206044348
+156.228.85.222 1 1 24439 20250201233142
+178.74.226.43 1 1 24439 20250212070313
+43.157.168.43 1 1 6330 20250225182051
+182.43.70.143 2 2 12660 20250228022130
+188.213.202.123 1 1 24439 20250213110125
+185.147.125.24 2 2 48878 20250203122700
+43.153.10.83 1 1 6330 20250224135822
+71.18.255.47 0 3 34094 
+109.225.42.41 1 1 24439 20250203083043
+103.136.221.51 0 2 10395 
+44.243.95.218 1 1 6330 20250216040047
+186.31.59.236 7 20 5362208 20250226212956
+168.119.249.94 1 1 24439 20250221232451
+85.254.40.114 1 1 6330 20250208145716
+94.228.240.121 2 2 48878 20250218054353
+62.113.114.57 2 2 48878 20250219165146
+182.42.111.156 5 5 31650 20250227154908
+104.248.171.226 1 1 6330 20250223143849
+43.153.54.138 4 4 25320 20250220060812
+209.127.107.124 1 1 6330 20250202024734
+18.222.227.26 1 1 0 20250223071056
+43.153.71.132 5 5 29609 20250224012034
+44.229.42.250 1 1 6330 20250228214209
+54.88.179.33 7 7 96517 20250214020615
+49.51.180.2 3 3 18990 20250226233530
+23.105.150.85 1 1 5800 20250222171816
+168.119.248.63 3 14 226375 20250218060609
+62.109.29.75 1 1 24439 20250212104640
+216.131.105.246 4 4 97756 20250211194004
+43.153.10.13 4 4 20038 20250227220138
+62.210.80.46 2 2 48878 20250210132256
+170.106.167.214 3 3 18990 20250227154405
+91.124.137.184 2 2 6689 20250206084818
+180.110.203.108 4 4 25320 20250226083527
+44.204.255.236 1 1 6330 20250227201056
+45.15.162.50 2 2 48878 20250205111437
+165.22.31.161 2 2 12660 20250224234749
+45.93.184.141 1 1 6330 20250228160628
+188.34.153.135 1 1 24439 20250219055041
+43.159.149.216 3 3 18990 20250227185239
+171.6.25.119 2 2 48878 20250206092107
+116.179.33.12 0 1 8906 
+171.5.3.127 2 2 48878 20250211121702
+99.79.161.78 2 2 0 20250202183924
+43.128.100.206 1 1 6330 20250202013619
+190.111.161.227 1 1 24439 20250206131808
+37.19.223.23 2 2 48878 20250222145523
+188.34.160.151 1 1 24439 20250218134015
+34.211.67.117 1 1 24439 20250219214208
+43.159.143.187 1 1 6330 20250206102335
+205.169.39.15 1 1 6330 20250203072702
+94.131.54.68 1 1 6330 20250217145209
+156.233.75.116 2 2 6689 20250202224739
+172.96.83.170 3 3 12489 20250227203542
+216.131.112.242 2 2 48878 20250228204416
+69.160.160.55 1 14 5144928 20250206202415
+69.176.86.186 1 1 6330 20250227092419
+119.28.177.175 3 3 18990 20250227231427
+216.131.110.210 2 2 48878 20250225010450
+185.174.156.121 2 2 48878 20250222053632
+43.155.27.244 4 4 25320 20250227014215
+152.42.252.112 1 1 6330 20250226012143
+212.227.32.199 2 2 48878 20250225013053
+49.51.73.183 2 2 12660 20250228025207
+217.160.202.182 2 2 12660 20250226115431
+188.34.179.176 1 1 24439 20250213104935
+182.44.9.147 2 2 12660 20250219132247
+116.179.33.72 0 1 4289 
+43.153.73.200 1 1 6330 20250222004207
+49.51.183.75 2 2 12660 20250208123651
+36.111.67.189 2 2 12660 20250226235800
+43.130.3.122 1 1 1048 20250206130616
+149.50.217.144 2 2 48878 20250204131815
+43.133.144.165 1 1 6330 20250207033628
+186.64.118.90 1 1 5800 20250218142747
+185.180.230.228 2 2 48878 20250203145338
+184.168.121.153 2 2 6689 20250205065435
+50.92.89.7 1 1 24439 20250205202740
+209.121.189.76 1 1 6330 20250224173424
+172.233.0.104 1 1 24439 20250210194316
+43.155.188.157 1 1 6330 20250227220904
+203.33.203.148 4 4 25320 20250222145756
+43.130.12.43 3 3 13708 20250228051503
+123.6.49.12 4 16 8377903 20250228030714
+199.244.88.219 2 2 12660 20250205141923
+43.153.74.75 1 1 6330 20250223152357
+216.131.109.245 2 2 48878 20250202225808
+212.102.46.36 2 2 6689 20250203225013
+167.172.183.154 1 1 6330 20250209155322
+43.167.236.228 1 1 6330 20250223013252
+43.133.220.37 1 1 6330 20250224132254
+138.197.168.47 1 1 6330 20250227123839
+185.209.28.214 6 6 146634 20250227003358
+60.247.75.142 1 1 6330 20250206161243
+172.58.253.130 5 18 118446 20250218015935
+178.151.138.10 2 2 48878 20250212100558
+109.248.204.137 2 2 48878 20250219134819
+117.150.51.194 1 1 6330 20250205104236
+68.178.156.94 1 1 5800 20250216130957
+94.46.220.4 2 2 48878 20250225130810
+42.83.147.55 3 3 18990 20250227221258
+43.153.113.127 1 1 1048 20250210140443
+89.37.95.207 1 1 24439 20250217210430
+170.106.180.139 1 1 6330 20250223094643
+109.248.204.62 1 1 24439 20250202204930
+192.36.109.128 1 1 6330 20250205042937
+81.199.26.15 1 1 24439 20250212225716
+31.171.152.103 2 2 48878 20250206031209
+43.156.228.27 2 2 12660 20250227161104
+27.115.124.101 1 7 162667 20250219165039
+182.131.0.15 1 1 6330 20250224022401
+111.240.195.72 2 2 48878 20250219083911
+37.19.223.250 2 2 48878 20250215045206
+181.214.107.131 1 1 5800 20250207232253
+43.130.74.193 1 1 4289 20250208124317
+185.251.19.121 1 1 24439 20250206051318
+150.109.230.210 1 1 6330 20250227225249
+128.199.116.127 1 1 6330 20250221151247
+95.73.125.253 2 2 48878 20250225100549
+194.34.232.90 1 5 65561 20250215091903
+43.135.182.43 2 2 12660 20250226030253
+162.223.90.130 1 1 5800 20250206085415
+35.72.126.79 1 1 6330 20250215000417
+172.241.242.135 1 1 5800 20250221054232
+116.179.33.82 1 1 77160 20250219074859
+81.163.253.229 2 2 48878 20250205023313
+178.128.165.150 1 1 6330 20250215130600
+90.156.231.117 6 17 264896 20250222032627
+116.179.33.18 1 2 35854 20250205080423
+47.79.98.205 1 1 6330 20250218174331
+116.179.33.138 0 1 2079 
+132.148.182.144 1 1 5800 20250216110316
+114.104.134.41 7 20 5362208 20250206031552
+18.219.203.209 1 1 0 20250221082923
+72.9.157.224 2 2 48878 20250202021519
+27.115.124.6 2 11 1066634 20250219165040
+44.201.51.158 1 1 6330 20250209235913
+43.167.239.66 4 4 25320 20250222034339
+185.226.196.9 2 2 12660 20250226185658
+54.196.53.75 1 1 6330 20250203193822
+43.135.140.225 4 4 23279 20250228012726
+34.219.224.43 1 1 6330 20250212034341
+185.147.212.247 4 4 97756 20250227150042
+205.185.193.250 2 2 48878 20250215082435
+27.115.124.45 4 12 164122 20250228030713
+43.167.241.46 1 1 6330 20250220174932
+43.157.209.252 1 1 6330 20250225121334
+45.131.193.128 1 1 24439 20250205185043
+77.35.209.165 2 2 48878 20250218221956
+34.227.72.145 1 1 6330 20250217194121
+44.222.101.157 2 2 0 20250213150529
+42.83.147.54 1 1 6330 20250208065108
+49.51.39.209 3 3 18990 20250228004638
+43.165.65.180 1 1 6330 20250225074031
+138.219.122.9 1 1 24439 20250228140210
+177.144.70.47 1 1 24439 20250220100944
+81.4.210.243 2 2 48878 20250203155740
+47.11.131.233 7 20 5362208 20250219215829
+47.82.11.27 1 1 6330 20250220173050
+188.162.80.229 2 2 48878 20250217171043
+45.89.148.211 1 1 6330 20250219204546
+104.251.86.122 2 2 6689 20250218220654
+43.153.96.79 1 1 6330 20250227214127
+174.138.58.125 1 1 6330 20250217132945
+43.153.85.46 3 3 18990 20250225060138
+3.81.17.142 1 1 6330 20250208134945
+185.244.180.153 2 2 48878 20250228032902
+75.138.84.96 8 21 5368538 20250204110635
+35.171.144.152 5 5 47639 20250214020616
+212.97.69.6 1 1 24439 20250212155005
+168.119.57.143 3 3 73317 20250227183207
+203.83.11.14 1 1 6330 20250214071833
+35.90.239.48 1 1 6330 20250208052940
+43.135.138.128 4 4 25320 20250228130529
+116.179.33.145 0 1 2734 
+38.145.218.219 1 5 65561 20250214143824
+69.167.7.36 2 2 48878 20250203173258
+43.155.195.141 1 1 6330 20250227072947
+182.40.104.255 1 1 6330 20250216091431
+188.34.165.75 2 13 201936 20250214064202
+69.16.147.250 4 4 97756 20250212034816
+173.245.207.242 4 4 97756 20250207001550
+77.51.6.244 2 2 48878 20250211051249
+89.248.172.183 3 3 18460 20250224220310
+49.51.253.83 2 2 12660 20250224051050
+185.220.101.2 4 4 62233 20250223221845
+81.163.253.228 2 2 48878 20250212014543
+46.8.14.233 2 2 48878 20250213201722
+45.156.130.33 1 1 6330 20250202104411
+43.153.15.51 1 1 6330 20250220073753
+116.179.33.139 0 1 4289 
+43.135.142.37 1 1 6330 20250219154521
+49.51.38.193 2 2 5337 20250207204834
+5.254.23.70 1 1 889 20250205080420
+43.157.170.126 4 4 25320 20250227134449
+36.41.75.167 6 6 35939 20250228013926
+68.151.152.155 1 1 24439 20250215002743
+194.127.173.103 2 2 48878 20250220225717
+71.18.255.83 0 1 4289 
+80.240.23.139 1 1 24439 20250210061703
+47.236.98.228 1 1 6330 20250221042458
+43.157.170.13 2 2 12660 20250225163637
+204.93.149.127 1 1 6330 20250212184326
+188.143.244.133 1 1 6330 20250210050457
+91.84.104.177 3 3 73317 20250216153549
+173.245.207.243 2 2 48878 20250222190735
+45.89.110.191 2 2 48878 20250204032650
+42.83.147.53 1 1 6330 20250219145234
+43.130.53.252 2 2 12660 20250228170346
+121.229.185.160 3 3 18990 20250225015817
+43.135.183.82 2 2 12660 20250225161042
+71.18.255.30 1 4 64368 20250213161948
+217.107.228.17 3 3 73317 20250205183913
+43.153.123.4 3 3 18990 20250224155154
+69.167.29.17 2 2 48878 20250214212426
+144.91.110.164 5 18 212685 20250225145641
+176.211.197.37 3 3 73317 20250227232505
+170.106.73.216 1 1 6330 20250225053128
+95.164.46.171 3 3 73317 20250212161522
+188.130.219.148 2 2 48878 20250205101601
+165.154.226.63 2 2 48878 20250226124830
+79.127.148.129 2 2 12660 20250212032800
+199.244.88.227 1 1 6330 20250221194913
+43.166.142.76 1 1 6330 20250209131711
+167.234.216.28 1 1 6330 20250209045255
+146.70.181.228 11 11 268829 20250226082841
+5.78.72.4 2 2 12660 20250204100112
+106.119.167.146 4 4 25320 20250220153732
+43.157.172.39 1 1 6330 20250225100657
+178.213.4.112 1 1 24439 20250217110524
+46.246.8.25 1 1 24439 20250211100434
+43.135.144.126 2 2 12660 20250226033007
+23.22.107.123 1 1 1048 20250209173017
+72.13.46.5 3 3 16949 20250209062858
+46.8.56.42 3 3 73317 20250212060058
+49.51.50.147 3 3 16949 20250222172452
+46.246.8.7 2 2 48878 20250221120359
+208.91.64.37 2 2 48878 20250218234752
+69.167.30.1 2 2 48878 20250215235517
+68.71.249.158 2 2 48878 20250206134335
+194.233.168.62 1 1 24439 20250215234638
+43.130.40.120 1 1 6330 20250226050556
+185.247.137.88 1 1 6330 20250225213038
+168.228.45.135 3 3 7578 20250213095812
+185.12.151.99 1 1 6330 20250207093741
+43.153.27.244 3 3 14908 20250222192444
+43.129.58.235 1 1 6330 20250222165423
+170.106.113.235 2 2 7378 20250221034013
+194.135.36.18 2 2 48878 20250218161112
+81.19.137.84 2 2 48878 20250206072801
+221.229.106.25 3 3 18990 20250220090512
+123.187.240.242 4 4 25320 20250222070049
+116.179.33.13 0 1 3342 
+186.81.100.3 2 2 11600 20250219092415
+46.228.199.158 4 4 25320 20250220002815
+119.96.24.54 2 2 12660 20250220055124
+139.59.5.251 1 1 6330 20250221112850
+170.106.140.110 1 1 6330 20250223005910
+45.156.128.56 1 1 6330 20250208034944
+123.6.49.15 4 8 126092 20250228030714
+54.164.4.51 2 2 0 20250211145516
+94.103.83.173 6 6 146634 20250219074234
+34.211.230.28 6 19 5321152 20250215135659
+43.157.179.227 1 1 6330 20250228014311
+95.72.116.3 2 2 48878 20250212020538
+216.232.146.170 2 2 48878 20250210021615
+43.153.36.110 1 1 6330 20250222130441
+116.179.33.73 0 1 3342 
+43.130.3.120 2 2 12660 20250221232214
+132.148.180.182 1 1 6330 20250227035720
+62.197.156.19 1 1 6330 20250217111944
+178.159.37.4 2 2 48878 20250206023809
+182.42.110.255 4 4 25320 20250227015548
+212.34.136.236 2 2 48878 20250208164837
+45.8.19.66 1 1 24439 20250205071449
+93.158.91.34 1 1 6330 20250203155928
+49.51.72.76 3 3 18990 20250226142250
+45.10.165.138 1 1 5800 20250201193125
+117.132.188.205 1 1 6330 20250224195948
+84.54.44.204 2 2 48878 20250220074657
+91.84.107.96 3 3 73317 20250211034522
+188.34.160.157 2 2 48878 20250225164545
+138.201.186.178 2 2 48878 20250224084716
+216.131.68.240 2 2 48878 20250228181201
+43.156.109.53 1 1 6330 20250217033625
+43.165.65.75 2 2 12660 20250223200215
+45.156.131.25 1 1 6330 20250215180403
+165.22.230.183 1 1 6330 20250203115452
+87.240.52.143 2 2 48878 20250204075633
+46.8.223.183 1 1 24439 20250201233109
+89.248.165.91 1 1 24439 20250211151634
+198.181.163.249 2 2 48878 20250221070313
+18.212.79.242 2 2 0 20250209143625
+101.33.55.204 1 1 6330 20250223034703
+185.173.37.60 2 2 48878 20250227021720
+43.173.1.57 2 2 12660 20250225041149
+94.181.187.69 8 8 153323 20250219051810
+43.134.142.8 1 1 6330 20250208151236
+43.159.128.155 2 2 12660 20250206125615
+116.179.33.202 0 1 7053 
+194.28.209.179 2 2 48878 20250216160020
+142.93.147.115 1 1 6330 20250219113454
+216.181.60.67 1 1 24439 20250226230313
+117.86.6.25 2 2 48878 20250225132617
+123.6.49.44 3 11 2066453 20250228030701
+43.158.91.71 3 3 16949 20250228001543
+168.119.187.84 1 1 24439 20250223162122
+114.80.36.40 1 1 6330 20250210030721
+188.130.129.238 2 2 48878 20250225230458
+113.62.169.130 3 3 18990 20250213225126
+43.135.134.127 1 1 6330 20250225093934
+46.8.110.191 2 2 48878 20250219071631
+101.32.208.70 1 1 6330 20250223232556
+116.202.100.182 1 1 24439 20250226004537
+43.135.145.77 2 2 7378 20250206154254
+124.156.157.91 1 1 6330 20250221114007
+43.155.129.131 1 1 6330 20250222133008
+104.234.32.24 1 1 24439 20250205095203
+222.79.104.23 4 4 25320 20250223103848
+146.120.161.147 2 2 48878 20250217125019
+3.81.8.227 11 11 62307 20250210223157
+171.243.30.135 2 2 48878 20250202230051
+43.131.243.61 2 2 12660 20250224091735
+101.91.148.219 6 6 37980 20250223201558
+103.24.234.173 1 1 5800 20250215190300
+54.82.170.99 1 1 0 20250207061246
+173.249.196.176 2 2 12660 20250227171616
+43.163.8.36 1 1 6330 20250206112603
+43.166.7.113 1 1 6330 20250208095832
+77.51.4.158 2 2 48878 20250221122358
+223.15.245.170 1 1 6330 20250202160607
+43.159.145.149 1 1 6330 20250206155115
+185.242.7.21 4 4 97756 20250202044113
+116.179.33.83 0 1 3342 
+185.174.159.151 2 2 48878 20250203131950
+176.125.230.153 4 4 97756 20250226071740
+185.220.100.244 2 2 174 20250227032152
+43.159.152.187 1 1 6330 20250224112547
+43.130.102.223 1 1 6330 20250218183115
+188.34.157.145 2 13 201936 20250222054831
+43.159.132.207 1 1 1048 20250210145501
+92.100.129.159 2 2 48878 20250206113408
+79.127.148.130 1 1 6330 20250212003553
+186.189.147.231 2 2 6689 20250202074952
+43.153.87.54 3 3 18990 20250228143229
+185.53.251.28 2 2 48878 20250219025949
+37.139.53.32 1 1 24439 20250207195206
+43.155.140.157 4 4 25320 20250226012927
+194.28.211.62 2 2 48878 20250221002057
+192.36.173.21 1 1 6330 20250204124557
+43.128.156.124 1 1 6330 20250224014829
+116.107.185.39 2 2 48878 20250207090136
+111.231.12.66 1 1 6330 20250209161141
+13.69.171.81 1 1 0 20250226191229
+37.19.223.25 1 1 24439 20250205160527
+165.154.208.235 2 2 48878 20250212062801
+194.135.215.194 6 6 146634 20250224150126
+89.113.155.54 1 1 24439 20250204073351
+176.37.78.37 2 2 48878 20250213094614
+82.147.84.215 11 11 268829 20250210033347
+181.214.107.116 1 1 5800 20250207064302
+45.129.181.193 1 1 6330 20250214025830
+43.133.139.6 5 5 31650 20250228235145
+49.51.183.84 1 1 6330 20250223192759
+212.34.147.119 3 3 73317 20250218154947
+5.178.3.222 2 2 48878 20250217093616
+43.159.139.164 5 5 31650 20250228073530
+103.136.220.222 0 1 8638 
+182.44.10.67 5 5 31650 20250222050358
+94.25.225.76 1 1 24439 20250220084659
+209.53.155.75 1 5 65561 20250225235519
+191.96.80.63 1 1 5800 20250207204847
+94.141.118.229 1 1 24439 20250212133502
+195.181.168.181 1 5 65561 20250214120621
+172.81.133.246 1 1 24439 20250206200550
+107.181.188.25 1 1 24439 20250228213057
+43.157.38.131 3 3 18990 20250227100514
+205.169.39.7 1 1 6330 20250204212921
+18.246.63.210 1 1 6330 20250216010421
+79.127.132.147 2 2 48878 20250206173554
+13.38.69.242 4 4 25320 20250212163603
+64.140.139.166 1 1 6330 20250208145719
+34.245.212.45 4 4 16363 20250202182926
+43.153.135.208 2 2 12660 20250224215938
+188.130.187.204 2 2 48878 20250220202750
+170.106.113.159 3 3 18990 20250209114849
+60.188.57.0 6 6 35939 20250228025203
+45.154.138.220 1 1 24439 20250208044128
+106.227.49.113 5 5 31650 20250222213354
+78.24.217.99 4 4 97756 20250220062101
+116.179.33.79 0 2 96502 
+65.1.179.106 1 1 6330 20250214053400
+46.191.187.120 1 1 24439 20250222130824
+92.118.79.81 3 3 73317 20250210062109
+34.213.51.158 2 2 12660 20250225075910
+88.80.26.2 1 1 24439 20250213000106
+69.16.147.120 2 2 48878 20250218085811
+185.147.125.18 8 8 195512 20250209223038
+175.6.217.4 5 5 31650 20250224061221
+188.34.179.202 2 2 48878 20250226164622
+43.165.70.220 3 3 18990 20250226070250
+114.96.103.33 5 5 31650 20250220105104
+46.8.23.98 1 1 24439 20250206072427
+116.179.33.146 0 1 29524 
+27.115.124.70 2 11 110183 20250228030713
+95.37.56.72 2 2 48878 20250226081848
+117.107.136.69 2 2 48878 20250212081350
+199.187.211.173 2 2 48878 20250208164125
+43.155.169.133 1 1 6330 20250213235519
+43.128.67.187 4 4 25320 20250225080520
+188.34.163.207 2 2 48878 20250225085117
+182.44.2.148 5 5 31650 20250218092744
+43.165.67.57 2 2 12660 20250227213042
+172.56.162.73 8 21 5368538 20250207202749
+116.179.33.11 0 1 3349 
+43.130.228.73 1 1 6330 20250221090418
+82.147.84.210 2 2 48878 20250210161150
+185.137.178.64 2 2 48878 20250206002752
+163.172.188.151 1 1 6330 20250224151210
+170.106.72.93 5 5 31650 20250226091528
+43.130.16.140 2 2 12660 20250227235744
+43.159.128.247 1 1 6330 20250227211418
+104.153.80.28 2 2 6689 20250228210129
+49.7.227.204 5 5 31650 20250228001538
+116.179.33.213 0 1 281 
+37.139.53.46 1 1 24439 20250205011021
+149.34.245.204 2 2 6689 20250208120612
+42.83.147.56 1 1 6330 20250209121653
+170.106.72.178 1 1 6330 20250221084140
+162.240.238.246 1 1 5800 20250214025107
+37.19.223.114 2 2 48878 20250201172834
+41.170.80.74 2 2 48878 20250206173503
+212.49.102.254 1 1 24439 20250213213845
+188.34.160.149 8 8 195512 20250228032108
+217.15.164.190 1 1 6330 20250203213548
+109.248.143.179 1 1 24439 20250202173314
+117.33.163.216 7 7 44310 20250227210202
+162.62.132.25 3 3 18990 20250227034813
+43.153.47.201 1 1 6330 20250227180731
+182.42.105.144 5 5 31650 20250226103522
+209.53.155.51 1 5 65561 20250227094846
+43.153.7.191 1 1 4289 20250220084119
+69.176.87.116 1 1 6330 20250221170746
+107.173.45.40 2 2 48878 20250207134426
+89.110.95.95 1 1 24439 20250225093450
+43.153.216.189 1 1 6330 20250210145459
+176.126.103.38 2 2 48878 20250202014543
+109.248.14.89 2 2 48878 20250211233343
+167.253.67.14 1 1 24439 20250221232822
+170.106.147.63 1 1 6330 20250221194055
+220.181.51.118 1 1 6330 20250219074857
+138.199.12.58 2 2 6689 20250215212947
+54.208.57.212 1 1 6330 20250213215345
+170.106.143.6 2 2 12660 20250228023849
+45.130.203.207 1 1 24439 20250206045427
+45.89.63.207 2 2 48878 20250223130838
+5.62.57.1 1 1 6330 20250218011231
+43.157.38.228 3 3 18990 20250224115005
+23.82.169.17 4 4 23200 20250214063036
+103.137.24.21 1 1 889 20250219181542
+115.231.78.8 2 2 30769 20250218183755
+188.34.157.144 3 3 73317 20250218214054
+45.154.138.174 1 1 24439 20250208044128
+43.228.237.156 3 3 7578 20250217143415
+65.109.89.168 4 4 97756 20250212082759
+34.213.91.33 1 1 6330 20250207140308
+116.179.33.81 0 1 8638 
+103.133.176.233 1 1 457 20250228050131
+110.166.71.39 6 6 37980 20250220034826
+43.163.8.148 1 1 6330 20250212095126
+109.248.205.212 1 1 24439 20250224051623
+43.135.145.117 2 2 12660 20250224193844
+3.82.169.37 1 1 6330 20250223010301
+124.156.226.179 2 2 12660 20250226162421
+192.42.116.213 4 4 62233 20250213025133
+43.152.72.244 1 1 6330 20250220065451
+42.48.46.178 2 2 48878 20250223052031
+194.5.53.143 1 1 5010 20250205035632
+27.115.124.53 1 13 1188606 20250228030713
+5.62.20.56 1 1 24439 20250209154722
+43.153.67.21 1 1 6330 20250208130340
+93.85.158.133 2 2 48878 20250209230922
+167.99.82.193 1 1 6330 20250205121013
+116.179.33.137 0 1 281 
+3.237.86.101 2 2 12660 20250202052707
+54.175.118.204 2 2 0 20250212150815
+27.115.124.109 2 12 4156730 20250219165040
+192.121.171.245 2 2 48878 20250209133616
+172.81.133.244 1 1 24439 20250209024549
+192.42.116.179 2 2 48878 20250213000055
+43.153.76.247 1 1 6330 20250226160055
+173.239.226.152 1 1 5800 20250211122802
+43.135.135.57 3 3 18990 20250226005402
+87.249.132.9 2 2 48878 20250222202034
+69.176.91.233 1 1 6330 20250227063509
+122.230.53.80 7 20 5362208 20250208012300
+43.135.144.81 1 1 6330 20250220103038
+195.78.54.64 4 4 97756 20250206181540
+159.69.241.102 3 3 73317 20250222232253
+151.138.13.148 4 4 25320 20250225211925
+43.159.138.217 3 3 18990 20250225231713
+54.204.236.199 1 1 1048 20250207150541
+185.17.135.79 4 4 97756 20250212232835
+43.157.180.116 1 1 6330 20250221045632
+43.133.14.237 1 1 6330 20250224213244
+54.198.236.20 10 10 244390 20250204210454
+27.115.124.38 0 6 98949 
+203.23.179.26 2 2 6689 20250203233716
+188.130.143.216 2 2 48878 20250218102220
+43.153.19.83 1 1 6330 20250215132401
+54.161.222.217 1 1 6330 20250206142346
+43.173.1.69 1 1 6330 20250222031801
+181.214.167.241 3 3 73317 20250202221928
+185.91.69.125 3 3 7578 20250208072344
+43.133.72.69 2 2 12660 20250207134353
+107.159.215.29 1 1 24439 20250205202741
+43.153.96.233 1 1 6330 20250227055500
+140.99.83.86 2 2 6689 20250213132251
+1.169.99.14 2 2 48878 20250210211844
+217.142.184.125 1 5 235373 20250206114218
+49.51.204.74 2 2 12660 20250226073319
+176.67.83.246 4 4 97756 20250222055838
+3.17.178.7 1 1 6330 20250201020009
+77.91.70.87 14 14 342146 20250220122544
+223.244.35.77 5 5 31650 20250225072041
+77.51.25.47 2 2 48878 20250217144531
+198.12.89.157 6 6 20067 20250225024848
+209.52.27.152 1 1 24439 20250209125439
+43.135.145.73 5 5 31650 20250223074507
+77.238.243.110 2 2 48878 20250213150826
+180.102.134.69 2 2 12660 20250206155230
+170.106.82.209 1 1 6330 20250222210407
+116.179.33.71 0 1 4289 
+37.99.36.14 2 2 48878 20250213153452
+45.136.119.53 3 3 73317 20250225153740
+45.156.128.58 1 1 6330 20250208034944
+62.141.44.236 1 1 6330 20250202100332
+212.102.33.199 1 5 65561 20250215200211
+185.108.107.62 4 4 97756 20250218233105
+116.179.33.140 0 2 32873 
+43.156.168.214 1 1 6330 20250216083935
+45.15.162.88 2 2 48878 20250205040018
+124.156.193.7 1 1 6330 20250206140231
+58.49.233.126 3 3 18990 20250222020043
+185.7.214.130 8 8 195512 20250215040758
+71.18.255.94 0 1 3349 
+103.136.221.222 0 3 14327 
+52.194.80.190 2 2 11600 20250215190043
+49.51.178.45 1 1 6330 20250208153410
+109.61.205.38 2 2 48878 20250203151147
+52.3.12.243 1 1 1048 20250201180116
+95.164.114.218 2 2 48878 20250208054342
+154.196.71.236 2 2 48878 20250226134941
+192.3.7.202 1 1 5800 20250205115957
+37.139.53.202 3 3 73317 20250213155756
+89.248.165.93 2 2 48878 20250208015642
+116.179.33.209 0 1 3342 
+95.164.45.150 2 2 48878 20250204173236
+203.2.64.59 6 6 37980 20250227174628
+43.157.147.3 3 3 18990 20250228022124
+185.244.181.2 2 2 48878 20250228083248
+98.85.92.10 1 1 1048 20250228101540
+45.130.203.192 1 1 24439 20250206041903
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 28
+20250201 58 67 1189383 41
+20250202 106 106 1983124 57
+20250203 75 80 1486730 46
+20250204 104 121 7333326 49
+20250205 122 148 12931981 67
+20250206 122 152 12801616 75
+20250207 131 148 7404721 76
+20250208 116 129 7001723 73
+20250209 95 95 1590859 65
+20250210 84 95 1784312 47
+20250211 84 97 6760615 48
+20250212 82 93 1638950 55
+20250213 81 92 1578654 52
+20250214 88 112 1971154 53
+20250215 70 91 6555032 44
+20250216 65 65 1262208 41
+20250217 57 57 1055649 38
+20250218 100 124 2200448 54
+20250219 116 148 12911333 66
+20250220 127 127 2107830 87
+20250221 103 111 1824633 68
+20250222 92 114 1861283 61
+20250223 107 120 6946642 64
+20250224 96 109 6717536 63
+20250225 111 119 1895168 76
+20250226 95 119 7025753 61
+20250227 123 151 7480908 70
+20250228 140 218 14216273 78
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 1
+15mn-30mn 8
+0s-30s 1621
+2mn-5mn 7
+30s-2mn 12
+30mn-1h 16
+5mn-15mn 10
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 13
+/ 2440 44953850 1550 1486
+/index.php 94 720723 78 85
+/documents/First-Time_Inquiry_Policy.html 70 74206 22 59
+/documents/privacy_policy.html 26 158809 13 14
+/css/font-awesome/fonts/fontawesome-webfont.woff2 24 1774680 3 8
+/fonts/montserrat/montserrat-regular-webfont.woff2 20 357656 3 2
+/fonts/montserrat/montserrat-bold-webfont.woff2 20 359784 0 3
+/fonts/librebaskerville/librebaskerville-bold-webfont.woff2 19 557640 0 10
+/fonts/librebaskerville/librebaskerville-regular-webfont.woff2 19 545832 3 1
+/fonts/librebaskerville/librebaskerville-italic-webfont.woff2 14 574784 0 4
+/inc/sendEmail.php 2 174 1 1
+/admin/ 1 5010 1 1
+/README.md 1 457 1 1
+END_SIDER
+
+# Payload Range - Payload Frequency
+BEGIN_FILESIZE 6
+2K-5K 48
+5K+ 276
+500-1K 9
+100-500 6
+1K-2K 60
+0-44 3
+END_FILESIZE

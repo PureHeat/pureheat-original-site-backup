@@ -1,0 +1,76 @@
+Return-Path: <>
+Delivered-To: nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net
+Received: from p3plzcpnl472841.prod.phx3.secureserver.net
+	by p3plzcpnl472841.prod.phx3.secureserver.net with LMTP
+	id 5PpTE4NRNWkRQAUAkUzW7Q
+	(envelope-from <>)
+	for <nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net>; Sun, 07 Dec 2025 03:05:55 -0700
+Return-path: <>
+Envelope-to: nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net
+Delivery-date: Sun, 07 Dec 2025 03:05:55 -0700
+Received: from mailnull by p3plzcpnl472841.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	id 1vSBeN-00000001RWZ-0P3Y
+	for nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net;
+	Sun, 07 Dec 2025 03:05:55 -0700
+X-Failed-Recipients: pureHeatBiz@gmail.com
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@p3plzcpnl472841.prod.phx3.secureserver.net>
+To: nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net
+References: <E1vSBeK-00000001RUL-2ZEp@p3plzcpnl472841.prod.phx3.secureserver.net>
+Content-Type: multipart/report; report-type=delivery-status; boundary=1765101955-eximdsn-1177112332
+MIME-Version: 1.0
+Subject: Mail delivery failed: returning message to sender
+Message-Id: <E1vSBeN-00000001RWZ-0P3Y@p3plzcpnl472841.prod.phx3.secureserver.net>
+Date: Sun, 07 Dec 2025 03:05:55 -0700
+
+--1765101955-eximdsn-1177112332
+Content-type: text/plain; charset=us-ascii
+
+This message was created automatically by mail delivery software.
+
+A message that you sent could not be delivered to one or more of its
+recipients. This is a permanent error. The following address(es) failed:
+
+  pureHeatBiz@gmail.com
+    host p3nlsmtpcp01-v01.prod.phx3.secureserver.net [132.148.124.48]
+    SMTP error from remote mail server after end of data:
+    552 5.2.0 SBeMvDK2swIwd :: CPANEL :: Message rejected for spam or virus content ::
+    Please include this entire message when contacting support ::
+    v=2.4 cv=J64AKgnS c=1 sm=1 tr=0 ts=69355182 p=99oJzaO9h9cA:10 p=MbZpQM5qybOu6w-bhH5Z:22 a=yhk797whlhC8vMeY2BnXBg==:117 a=yhk797whlhC8vMeY2BnXBg==:17 a=8nJEP1OIZ-IA:10 a=wP3pNCr1ah4A:10 a=x7bEGLp0ZPQA:10 a=Gx3ruNDGugwA:10 a=pGLkceISAAAA:8 a=-DLSzvDfXCwh7s[truncated]
+
+--1765101955-eximdsn-1177112332
+Content-type: message/delivery-status
+
+Reporting-MTA: dns; p3plzcpnl472841.prod.phx3.secureserver.net
+
+Action: failed
+Final-Recipient: rfc822;pureHeatBiz@gmail.com
+Status: 5.0.0
+Remote-MTA: dns; p3nlsmtpcp01-v01.prod.phx3.secureserver.net
+Diagnostic-Code: smtp; 552 5.2.0 SBeMvDK2swIwd :: CPANEL :: Message rejected for spam or virus content :: Please include this entire message when contacting support :: v=2.4 cv=J64AKgnS c=1 sm=1 tr=0 ts=69355182 p=99oJzaO9h9cA:10 p=MbZpQM5qybOu6w-bhH5Z:22 a=yhk797whlhC8vMeY2BnXBg==:117 a=yhk797whlhC8vMeY2BnXBg==:17 a=8nJEP1OIZ-IA:10 a=wP3pNCr1ah4A:10 a=x7bEGLp0ZPQA:10 a=Gx3ruNDGugwA:10 a=pGLkceISAAAA:8 a=-DLSzvDfXCwh7slMPicA:9 a=1s2gUHsVK7csRjs2:21 a=_W_S_7VecoQA:10 a=wPNLvfGTeEIA:10 a=XizfDpD5ukwA:10 a=yfRxyxTtnTmvhriAwNp3:22 a=OTSp02acOC1tQ6H-oq0m:22 :: 100.00
+
+--1765101955-eximdsn-1177112332
+Content-type: message/rfc822
+
+Return-path: <nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net>
+Received: from nr4apna7mqed by p3plzcpnl472841.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	(envelope-from <nr4apna7mqed@p3plzcpnl472841.prod.phx3.secureserver.net>)
+	id 1vSBeK-00000001RUL-2ZEp
+	for pureHeatBiz@gmail.com;
+	Sun, 07 Dec 2025 03:05:54 -0700
+To: pureHeatBiz@gmail.com
+Subject: Contact Form Details
+From: hxTKSexPckkATtRO <kisantisw1995@gmail.com>
+Reply-To: kisantisw1995@gmail.com
+MIME-Version: 1.0
+Content-Type: text/html; charset=ISO-8859-1
+X-Mailer: PHP/7.4.33
+Message-Id: <E1vSBeK-00000001RUL-2ZEp@p3plzcpnl472841.prod.phx3.secureserver.net>
+Date: Sun, 07 Dec 2025 03:05:52 -0700
+X-PRODUCT: cpanel-shz
+X-ENVIRONMENT: prod
+X-DATACENTER: p3
+
+<html><body><strong><h1>#LoveExcelsAll</h1></strong><table rules="all" style="border-color: #666;" cellpadding="10"><tr style='background: #eee;'><td><strong>Name:</strong> </td><td>hxTKSexPckkATtRO</td></tr><tr><td><strong>Email:</strong> </td><td>kisantisw1995@gmail.com</td></tr><tr><td><strong>Phone Number:</strong> </td><td>7073713059</td></tr><tr><td><strong>Message:</strong> </td><td>XZWyAQUVYQYmQQFaYihUxg</td></tr><tr><td><strong>IN FOR SPECIAL EVENTS, AND OFFERS? </strong> </td><td>Yes. Please sign me up for special offers</td></tr></table></body></html>
+
+--1765101955-eximdsn-1177112332--

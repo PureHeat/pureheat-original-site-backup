@@ -1,0 +1,1256 @@
+# Webalizer V2.23-08 Incremental Data - 02/12/2026 02:38:50
+2026 2 12 2 38 50
+632 371 246 40 27 129 15442164 295 168 0
+4 1 85 1 12
+27 13 134511 22 17 15
+18 8 94703 15 9 9
+23 13 126357 20 13 13
+46 17 135212 26 29 20
+39 22 251457 24 13 12
+122 90 6822360 37 32 22
+32 12 70516 27 16 14
+165 79 1406600 24 111 13
+80 59 5744445 40 31 28
+16 7 51624 13 7 7
+60 48 585216 28 14 12
+4 3 19163 4 3 3
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+10 6 43250 7
+23 10 120079 15
+96 35 276182 88
+11 9 42388 9
+10 4 48113 4
+37 27 261843 6
+29 26 259365 14
+13 6 72379 7
+36 24 345565 9
+10 5 72796 5
+12 2 19633 5
+12 5 71732 6
+50 32 5430945 12
+17 4 38158 6
+67 52 1241312 22
+13 6 52173 7
+12 4 30590 6
+14 5 57073 9
+20 9 70393 14
+13 6 84264 7
+19 12 97098 13
+58 44 1213878 13
+41 34 5460477 6
+9 4 32478 5
+4
+0
+0
+371
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+257
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# -urls- 
+/fonts/librebaskerville/librebaskerville-bold-webfont.woff
+0 2 3473173807935598893 75608 0 0
+/css/micons/fonts/icomoon.eot
+0 2 7233112428768016183 55516 0 0
+/js/plugins.js
+0 11 94637938425296 514074 0 0
+/fonts/librebaskerville/librebaskerville-regular-webfont.woff
+0 2 3543545867693616247 74352 0 0
+/css/fonts.css
+0 8 94637938500336 2008 0 0
+/js/modernizr.js
+0 11 0 34936 0 0
+/css/micons/fonts/icomoon.ttf
+0 2 0 55418 0 0
+/fonts/montserrat/montserrat-regular-webfont.woff
+0 2 0 49454 0 0
+/fonts/montserrat/montserrat-bold-webfont.woff
+0 2 0 49950 0 0
+/fonts/lightgallery/lg.woff
+0 2 0 3034 0 0
+/inc/sendEmail.php
+0 3 0 18 0 0
+/images/contact-bg.jpg
+0 2 0 1980084 0 0
+/css/font-awesome/fonts/fontawesome-webfont.woff2
+0 5 0 385825 0 0
+/css/font-awesome/css/font-awesome.min.css
+0 8 0 53304 0 0
+/css/micons/fonts/icomoon.svg
+0 2 0 65168 0 0
+/fonts/lightgallery/lg.eot
+0 4 0 6200 0 0
+/css/font-awesome/fonts/fontawesome-webfont.eot
+0 4 0 379904 0 0
+/fonts/librebaskerville/librebaskerville-italic-webfont.woff2
+0 2 0 82120 0 0
+/images/LoveExcelsAll@424.jpg
+0 2 0 8060220 0 0
+/fonts/lightgallery/lg.ttf
+0 2 0 2984 0 0
+/fonts/librebaskerville/librebaskerville-bold-webfont.woff2
+0 5 0 154920 0 0
+/css/micons/fonts/icomoon.woff
+0 2 0 55472 0 0
+/js/main.js
+0 11 0 34716 0 0
+/fonts/librebaskerville/librebaskerville-italic-webfont.woff
+0 2 0 102286 0 0
+/fonts/librebaskerville/librebaskerville-regular-webfont.woff2
+0 5 0 151640 0 0
+/js/pace.min.js
+0 11 0 44946 0 0
+/css/font-awesome/fonts/fontawesome-webfont.ttf
+0 2 0 190024 0 0
+/documents/First-Time_Inquiry_Policy.html
+0 16 0 14861 11 3
+/documents/privacy_policy.html
+0 16 7885630522593735795 69550 12 3
+/
+0 158 72057594037928045 1299102 132 13
+/css/main.css
+0 10 3833457402261602304 82730 0 0
+/fonts/montserrat/montserrat-bold-webfont.woff2
+0 5 8389754659302223414 94675 0 0
+/css/base.css
+0 10 104 25350 0 0
+/fonts/lightgallery/lg.svg
+0 2 115197112615224 2966 0 0
+/css/font-awesome/fonts/fontawesome-webfont.svg
+0 2 8387233026349727744 257106 0 0
+/css/vendor.css
+0 10 0 84900 0 0
+/js/jquery-2.1.3.min.js
+0 11 0 317042 0 0
+/css/micons/micons.css
+0 8 0 15152 0 0
+/css/font-awesome/fonts/fontawesome-webfont.woff
+0 2 0 196058 0 0
+/fonts/montserrat/montserrat-regular-webfont.woff2
+0 5 0 94125 0 0
+# End Of Table - urls
+# -sites- (monthly)
+tor-exit-179.relayon.org
+0 2 2 895 1 1770616997
+/documents/First-Time_Inquiry_Policy.html
+ec2-47-128-50-38.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 1 1770049800
+/
+proxy-ca004-san36.ahrefs.net
+0 1 1 5800 1 1770855079
+/
+74.7.243.229
+0 47 40 1163411 1 1770388872
+-
+185.117.225.66
+0 24 22 5337969 1 1770640567
+/
+proxy-fr007-san134.ahrefs.net
+0 1 0 703 0 0
+-
+51.145.211.76
+0 1 1 6330 1 1770255659
+/
+104.210.140.139
+0 2 0 1406 0 0
+-
+ec2-47-128-23-15.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 1 1769924203
+/
+c108.ibou.io
+0 1 0 1699 0 0
+-
+proxy-fr004-san13.ahrefs.net
+0 1 0 703 0 0
+-
+18-214-138-148.crawl.amazonbot.amazon
+0 1 0 1699 0 0
+-
+176.65.149.98.ptr.pfcloud.network
+0 1 0 0 0 0
+-
+ec2-54-144-64-199.compute-1.amazonaws.com
+0 1 1 0 1 1770476053
+/documents/privacy_policy.html
+c020.babbar.eu
+0 1 0 1699 0 0
+-
+zl-amsc-nl-gp1-wk130d.internet-census.org
+0 1 1 6330 1 1770662266
+/
+5.133.192.160
+0 2 1 8029 1 1770567362
+/
+82.40.95.202
+0 1 0 1699 0 0
+-
+host-139-180-224-207.static.sprious.com
+0 2 2 6689 1 1770476558
+/documents/First-Time_Inquiry_Policy.html
+sh-chi-us-gp6-wk126d.internet-census.org
+0 3 2 14359 1 1770167876
+/
+ec2-47-128-45-207.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 0 0
+-
+zl-amsc-nl-gp1-wk130b.internet-census.org
+0 1 0 1699 0 0
+-
+10.bl.bot.semrush.com
+0 1 0 1699 0 0
+-
+27.46.75.18
+0 1 0 1699 0 0
+-
+45.131.194.194
+0 1 0 1699 0 0
+-
+3-222-190-107.crawl.amazonbot.amazon
+0 1 0 0 1 1770532981
+/documents/First-Time_Inquiry_Policy.html
+216.24.212.19
+0 1 1 24439 1 1770134306
+/
+180.252.163.236
+0 1 0 1699 0 0
+-
+ec2-52-22-175-199.compute-1.amazonaws.com
+0 1 1 0 1 1770533131
+/documents/First-Time_Inquiry_Policy.html
+193.19.109.111
+0 1 0 1699 0 0
+-
+50.2.38.47
+0 8 7 29555 1 1770521778
+/documents/First-Time_Inquiry_Policy.html
+proxy-ca012-san78.ahrefs.net
+0 1 1 8490 0 0
+-
+74.7.175.154
+0 1 0 703 0 0
+-
+proxy-ca019-san124.ahrefs.net
+0 1 1 2535 0 0
+-
+103.73.199.69
+0 1 1 6330 1 1769976377
+/
+195.211.122.249
+0 1 1 6330 1 1770171844
+/
+zl-amsc-nl-gp1-wk130a.internet-census.org
+0 2 0 3398 1 1770662285
+-
+159.65.43.55
+0 2 1 8029 1 1770209817
+/
+27.46.69.11
+0 1 0 1699 0 0
+-
+74.7.175.169
+0 1 0 703 0 0
+-
+c120.ibou.io
+0 1 0 1699 0 0
+-
+proxy-ca017-san138.ahrefs.net
+0 1 0 703 0 0
+-
+43.130.72.40
+0 1 1 6330 1 1770398139
+/
+petalbot-114-119-137-249.petalsearch.com
+0 3 3 13708 3 1770861354
+/
+146.190.210.92
+0 2 1 8029 1 1770558779
+/
+74.7.227.157
+0 1 1 5800 1 1770158632
+/
+igutic.earnningipti.co.uk
+0 3 2 50577 2 1770323236
+/
+msnbot-52-167-144-232.search.msn.com
+0 1 0 703 0 0
+-
+msnbot-52-167-144-212.search.msn.com
+0 1 0 703 0 0
+-
+198.235.24.162
+0 1 1 24439 1 1770641336
+/
+proxy-fr006-san221.ahrefs.net
+0 1 0 703 0 0
+-
+proxy-ca004-san218.ahrefs.net
+0 1 1 3156 0 0
+-
+43.167.245.18
+0 1 1 6330 1 1770401502
+/
+proxy-ca019-san87.ahrefs.net
+0 1 1 28822 0 0
+-
+proxy-ca007-san255.ahrefs.net
+0 1 1 5800 1 1770799778
+/
+197.bl.bot.semrush.com
+0 1 1 6330 1 1770229407
+/
+87-250-224-34.spider.yandex.com
+0 1 1 6330 1 1770613193
+/
+45.148.10.124
+0 4 0 6796 3 1770245140
+-
+185.223.152.42
+0 1 0 1699 0 0
+-
+193.37.33.89
+0 1 0 1699 0 0
+-
+triband-mum-59.183.35.181.mtnl.net.in
+0 1 1 6330 1 1770596967
+/
+74.7.227.10
+0 47 40 1163411 1 1770584998
+-
+198.235.24.44
+0 1 0 1699 1 1770657840
+-
+23.180.120.131
+0 1 1 6330 1 1770680443
+/
+205.210.31.154
+0 1 1 24439 1 1770619140
+/
+ec2-47-128-27-117.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 1 1769960109
+/
+105.99.15.236
+0 1 1 6330 1 1770053813
+/
+petalbot-114-119-132-36.petalsearch.com
+0 2 2 10619 2 1770695953
+/
+client.sambd.net
+0 1 1 6330 1 1770192296
+/
+198.235.24.68
+0 1 0 1699 1 1770402505
+-
+dsl-171-90-183-189-dynamic.prod-infinitum.com.mx
+0 1 1 6330 1 1770649873
+/
+msnbot-207-46-13-230.search.msn.com
+0 4 0 2812 0 0
+-
+proxy-ca000-san115.ahrefs.net
+0 1 1 8273 0 0
+-
+proxy-ca004-san198.ahrefs.net
+0 1 1 46734 0 0
+-
+ec2-47-128-46-68.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 1 1770482617
+/
+ec2-44-250-161-144.us-west-2.compute.amazonaws.com
+0 2 1 8029 1 1770712915
+/
+74.7.227.11
+0 1 1 5800 1 1770584982
+/
+18.50.114.37.in-addr.arpa
+0 6 6 85980 0 0
+-
+crawl-o4mj9i.mj12bot.com
+0 2 1 6503 1 1770042095
+/
+ec2-34-206-74-121.compute-1.amazonaws.com
+0 1 1 6330 1 1770238797
+/
+205.bl.bot.semrush.com
+0 1 1 6330 1 1770462835
+/
+75.97.206.53.res-cmts.blm.ptd.net
+0 1 1 5800 1 1770798115
+/
+ec2-13-127-200-213.ap-south-1.compute.amazonaws.com
+0 1 0 1699 1 1770252256
+-
+37.111.214.179
+0 1 0 1699 0 0
+-
+petalbot-114-119-144-163.petalsearch.com
+0 2 2 12660 2 1770379555
+/
+ec2-47-128-41-52.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 0 0
+-
+crawl-owja53.mj12bot.com
+0 2 1 6503 1 1770782741
+/
+msnbot-40-77-167-30.search.msn.com
+0 1 0 703 0 0
+-
+136.144.33.13
+0 1 0 1699 0 0
+-
+petalbot-114-119-138-35.petalsearch.com
+0 1 0 1699 0 0
+-
+146.174.172.239
+0 1 1 6330 1 1770386925
+/
+161.35.90.88
+0 2 1 8029 1 1770381472
+/
+crawl-9w1x4u.mj12bot.com
+0 2 1 6503 1 1770099453
+/
+sardine708.ahrefs.net
+0 16 16 290317 0 0
+-
+205.210.31.27
+0 1 1 24439 1 1770378816
+/
+222.125.142.162.censys-scanner.com
+0 3 1 8391 1 1770458678
+/
+136.144.35.218
+0 1 0 1699 0 0
+-
+54-204-12-115.crawl.amazonbot.amazon
+0 1 0 0 1 1770475865
+/documents/privacy_policy.html
+msnbot-52-167-144-136.search.msn.com
+0 1 1 3874 1 1769958100
+/documents/privacy_policy.html
+proxy-ca001-san178.ahrefs.net
+0 1 1 3176 0 0
+-
+198.235.24.199
+0 1 1 24439 1 1770352461
+/
+45.131.195.140
+0 1 0 1699 0 0
+-
+104.210.140.134
+0 1 0 703 0 0
+-
+181-202-177-186.interbourg.com.ar.202.177.186.in-addr.arpa
+0 1 1 6330 1 1769904490
+/
+66.163.118.146
+0 85 24 151920 1 1770518228
+/
+petalbot-114-119-156-146.petalsearch.com
+0 1 0 1699 0 0
+-
+213.209.159.175
+0 2 0 0 1 1770201387
+/
+proxy-ca006-san124.ahrefs.net
+0 1 0 703 0 0
+-
+sh-chi-us-gp6-wk126c.internet-census.org
+0 3 2 14359 1 1770167865
+/
+103.133.200-14.antbd.net
+0 1 1 6330 1 1769979222
+/
+198.235.24.134
+0 2 0 3398 2 1770401090
+-
+proxy-ca007-san217.ahrefs.net
+0 1 0 703 0 0
+-
+proxy-uk000-san106.ahrefs.net
+0 1 0 703 0 0
+-
+petalbot-114-119-145-125.petalsearch.com
+0 1 0 1699 0 0
+-
+147.185.132.115
+0 1 0 1699 0 0
+-
+88.155.45.199.censys-scanner.com
+0 4 1 10090 1 1770241539
+/
+torexit.107.189.30.69.com
+0 6 6 91774 1 1770617008
+/
+186.138.94.167.censys-scanner.com
+0 4 1 10090 1 1770851929
+/
+petalbot-114-119-135-42.petalsearch.com
+0 5 5 22286 5 1770716853
+/
+static.vnpt.vn
+0 11 8 43132 8 1770648134
+/documents/First-Time_Inquiry_Policy.html
+ec2-44-195-201-244.compute-1.amazonaws.com
+0 4 0 6796 0 0
+-
+c083.ibou.io
+0 1 1 6330 1 1770662875
+/
+ec2-47-128-44-235.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 0 0
+-
+tor-exit-132.relayon.org
+0 1 1 6 0 0
+-
+fulltextrobot-77-75-78-164.seznam.cz
+0 2 1 8029 1 1770365884
+/
+petalbot-114-119-152-245.petalsearch.com
+0 1 0 1699 0 0
+-
+205.210.31.227
+0 1 0 1699 0 0
+-
+161.115.239.217
+0 1 1 5800 1 1770386999
+/
+crawl-66-249-79-137.googlebot.com
+0 17 12 93790 1 1770269939
+/
+proxy-ca001-san13.ahrefs.net
+0 1 1 5800 1 1770146025
+/
+74.7.241.149
+0 1 0 703 0 0
+-
+202.76.135.119
+0 1 1 6330 1 1769929421
+/
+ec2-35-93-79-21.us-west-2.compute.amazonaws.com
+0 2 1 8029 1 1770667083
+/
+proxy-ca006-san47.ahrefs.net
+0 1 1 5800 1 1770309604
+/
+102.254.35.18
+0 1 1 6330 1 1770863930
+/
+proxy-ca003-san82.ahrefs.net
+0 1 1 5800 1 1770021300
+/
+187.138.94.167.censys-scanner.com
+0 4 1 10090 1 1769951513
+/
+209.87.169.140
+0 1 0 1699 0 0
+-
+ec2-34-216-200-129.us-west-2.compute.amazonaws.com
+0 21 19 5317675 1 1770416516
+/
+msnbot-40-77-167-52.search.msn.com
+0 1 0 703 0 0
+-
+proxy-uk002-san113.ahrefs.net
+0 1 0 703 0 0
+-
+74.7.243.195
+0 1 1 5800 1 1770787539
+/
+66.234.148.50
+0 2 2 48878 1 1769939411
+/
+136.144.35.195
+0 1 0 1699 0 0
+-
+202.76.135.1
+0 1 0 1699 0 0
+-
+142.252.234.227
+0 1 1 6330 1 1770274559
+/
+msnbot-40-77-167-17.search.msn.com
+0 1 0 703 0 0
+-
+74.7.241.186
+0 1 0 703 0 0
+-
+66.234.148.51
+0 2 2 48878 1 1770254814
+/
+ec2-47-128-23-19.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 0 0
+-
+110.87.137.177.in-addr.arpa.verointernet.com.br
+0 1 1 4289 1 1770812096
+/documents/privacy_policy.html
+ec2-47-128-62-207.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 0 0
+-
+205.210.31.163
+0 2 2 48878 2 1770636551
+/
+45.77.76.175.vultrusercontent.com
+0 1 1 6330 1 1770678022
+/
+173.239.240.159
+0 1 0 1699 0 0
+-
+45.146.54.10
+0 1 0 1699 0 0
+-
+msnbot-52-167-144-162.search.msn.com
+0 1 0 703 0 0
+-
+ec2-52-72-224-69.compute-1.amazonaws.com
+0 1 1 0 1 1770465526
+/
+185.238.231.242
+0 1 0 1699 0 0
+-
+205.210.31.78
+0 1 0 1699 1 1770657728
+-
+104.210.140.137
+0 1 0 703 0 0
+-
+ec2-98-89-254-180.compute-1.amazonaws.com
+0 5 0 8495 0 0
+-
+102.66.152.72
+0 1 0 1699 0 0
+-
+184-73-167-217.crawl.amazonbot.amazon
+0 1 0 0 1 1770465028
+/
+petalbot-114-119-130-57.petalsearch.com
+0 1 0 1699 0 0
+-
+141.140.0.32
+0 2 2 12660 1 1770188431
+/
+146.174.174.75
+0 1 1 6330 1 1769977361
+/
+202.76.141.218
+0 1 1 6330 1 1770123157
+/
+sh-chi-us-gp6-wk126b.internet-census.org
+0 5 1 13126 1 1770167891
+-
+ec2-47-128-45-108.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 0 0
+-
+amontpellier-658-1-91-69.w83-113.abo.wanadoo.fr
+0 1 1 6330 1 1770388726
+/
+ec2-47-128-44-68.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 0 0
+-
+4.bl.bot.semrush.com
+0 1 0 1699 0 0
+-
+crawl-vhnyxq.mj12bot.com
+0 2 1 6503 1 1770236775
+/
+proxy-ca011-san48.ahrefs.net
+0 1 1 5800 1 1770775064
+/
+187-61-213-94.cable.cabotelecom.com.br
+0 1 1 6330 1 1770647817
+/
+157.230.226.0
+0 1 1 5800 1 1770111680
+/
+157.245.35.99
+0 2 1 8029 1 1770731025
+/
+87-250-224-82.spider.yandex.com
+0 1 0 1699 0 0
+-
+74.7.227.18
+0 1 1 5800 1 1770402395
+/
+proxy-ca001-san106.ahrefs.net
+0 1 1 4086 0 0
+-
+198.235.24.158
+0 1 1 24439 1 1770053258
+/
+104.210.140.138
+0 2 0 1406 0 0
+-
+ns1016175.ip-15-204-182.us
+0 2 2 12660 2 1770760118
+/
+104.28.208.84
+0 2 2 12660 1 1770509013
+/
+136.144.35.221
+0 1 0 1699 0 0
+-
+193.bl.bot.semrush.com
+0 1 0 1699 0 0
+-
+ec2-35-172-9-70.compute-1.amazonaws.com
+0 1 1 6330 1 1770495966
+/
+123.23.246.98
+0 1 1 6330 1 1770791960
+/
+202.bl.bot.semrush.com
+0 1 1 1048 1 1770461585
+/documents/First-Time_Inquiry_Policy.html
+194.bl.bot.semrush.com
+0 1 1 4289 1 1770465628
+/documents/privacy_policy.html
+planetlab24.gino-research.net.in.tum.de
+0 1 0 1699 0 0
+-
+crawl-gdtwdi.mj12bot.com
+0 2 1 6503 1 1770435725
+/
+ec2-47-128-125-123.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 1 1770570884
+/
+proxy-uk002-san112.ahrefs.net
+0 1 0 703 0 0
+-
+crawl-66-249-79-136.googlebot.com
+0 12 11 141698 1 1770848291
+/
+162.62.213.187
+0 1 1 6330 1 1770400913
+/
+ec2-35-174-241-26.compute-1.amazonaws.com
+0 1 1 6330 1 1770658364
+/
+c086.ibou.io
+0 1 1 4289 1 1770662869
+/documents/privacy_policy.html
+74.7.230.12
+0 1 0 703 0 0
+-
+ec2-34-234-145-188.compute-1.amazonaws.com
+0 1 1 0 1 1769931281
+/documents/First-Time_Inquiry_Policy.html
+crawl-66-249-68-32.googlebot.com
+0 9 8 76122 0 0
+-
+198.235.24.222
+0 1 0 1699 0 0
+-
+ec2-35-172-190-231.compute-1.amazonaws.com
+0 1 1 6330 1 1769913166
+/
+37.140.223.220
+0 1 0 1699 0 0
+-
+136.144.33.210
+0 1 0 1699 0 0
+-
+198.235.24.215
+0 1 1 24439 1 1770646542
+/
+linux16.r00tbase.de
+0 2 1 7499 1 1770409438
+/
+c204.babbar.eu
+0 1 1 6330 1 1770078619
+/
+74.7.175.159
+0 1 0 703 0 0
+-
+109.107.225.56
+0 1 1 6330 1 1770853816
+/
+proxy-ca004-san104.ahrefs.net
+0 1 1 5800 1 1770453773
+/
+ns1014594.ip-15-204-161.us
+0 2 2 5337 1 1770820218
+/documents/privacy_policy.html
+crawl-toyn6r.mj12bot.com
+0 2 1 6503 1 1770583890
+/
+100-28-49-152.crawl.amazonbot.amazon
+0 1 0 0 1 1769930996
+-
+104.210.140.130
+0 1 0 703 0 0
+-
+petalbot-114-119-130-151.petalsearch.com
+0 1 1 1048 1 1770788893
+/documents/First-Time_Inquiry_Policy.html
+147.185.132.219
+0 1 0 1699 0 0
+-
+ec2-47-128-17-217.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 1 1770193710
+/
+msnbot-207-46-13-229.search.msn.com
+0 2 0 1406 0 0
+-
+ec2-47-128-112-153.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 1 1770299635
+/
+petalbot-114-119-128-236.petalsearch.com
+0 2 2 10619 2 1770677225
+/documents/privacy_policy.html
+193.36.225.66
+0 1 0 1699 0 0
+-
+panel.hostgenius.uk
+0 4 4 62233 1 1770405004
+/
+petalbot-114-119-147-196.petalsearch.com
+0 1 1 6330 1 1770677141
+/
+fulltextrobot-77-75-77-101.seznam.cz
+0 3 2 14359 2 1770447278
+/
+68.183.41.202
+0 2 1 8029 1 1770032825
+/
+crawl-82bkht.mj12bot.com
+0 2 1 6503 1 1770641348
+/
+crawl-66-249-68-39.googlebot.com
+0 6 4 45867 1 1770355993
+/
+petalbot-114-119-157-46.petalsearch.com
+0 1 0 1699 0 0
+-
+crawl-66-249-79-138.googlebot.com
+0 1 1 8490 0 0
+-
+proxy-ca010-san75.ahrefs.net
+0 1 0 703 0 0
+-
+ec2-100-30-5-6.compute-1.amazonaws.com
+0 1 0 1699 0 0
+-
+crawl-enanak.mj12bot.com
+0 2 1 6503 1 1770383707
+/
+159.203.39.45
+0 2 1 8029 1 1770269232
+/
+static.vnpt-hanoi.com.vn
+0 1 1 4289 1 1770553879
+/documents/privacy_policy.html
+tor-exit-13.zbau.f3netze.de
+0 1 1 5800 1 1770616973
+/
+c080.ibou.io
+0 1 1 6330 1 1770662905
+/
+147.185.132.150
+0 1 0 1699 0 0
+-
+ec2-47-128-121-197.ap-southeast-1.compute.amazonaws.com
+0 1 0 0 1 1770660255
+/
+proxy-us000-san35.ahrefs.net
+0 1 0 703 0 0
+-
+sh-chi-us-gp6-wk126a.internet-census.org
+0 4 0 6796 1 1770167906
+-
+54-198-33-233.crawl.amazonbot.amazon
+0 1 0 1699 0 0
+-
+104.210.140.133
+0 1 0 703 0 0
+-
+205.210.31.144
+0 1 1 24439 1 1769930215
+/
+proxy-fr000-san75.ahrefs.net
+0 1 0 703 0 0
+-
+# End Of Table - sites (monthly)
+# -sites- (daily)
+proxy-ca004-san36.ahrefs.net
+0 1 1 5800 1 1770855079
+/
+proxy-fr007-san134.ahrefs.net
+0 1 0 703 0 0
+-
+petalbot-114-119-137-249.petalsearch.com
+0 1 1 6330 1 1770861354
+/
+102.254.35.18
+0 1 1 6330 1 1770863930
+/
+# End Of Table - sites (daily)
+# -referrers- 
+https://pureheatentertainment.com/
+0 74
+https://pureheatentertainment.com
+0 37
+https://pureheatentertainment.com/css/micons/micons.css
+0 4
+https://www.pureheatentertainment.com/css/font-awesome/css/font-awesome.min.css
+0 6
+https://mail.australianwebdirectory.shop
+0 1
+https://www.pureheatentertainment.com/documents/privacy_policy.html
+0 1
+https://www.pureheatentertainment.com/css/micons/micons.css
+0 4
+https://www.pureheatentertainment.com/index.php
+0 3
+https://pureheatentertainment.com/js/plugins.js
+0 7
+- (Direct Request)
+0 360
+https://musweb.org
+0 1
+https://pureheatentertainment.com/css/main.css
+0 22
+https://pureheatentertainment.com/css/vendor.css
+0 5
+https://sitescooponline.com
+0 1
+https://pureheatentertainment.com/index.php
+0 14
+https://pureheatentertainment.com/css/font-awesome/css/font-awesome.min.css
+0 9
+https://www.pureheatentertainment.com/css/fonts.css
+0 10
+https://www.google.com
+0 1
+https://www.pureheatentertainment.com/css/vendor.css
+0 5
+https://pureheatentertainment.com/css/fonts.css
+0 22
+https://www.pureheatentertainment.com/js/plugins.js
+0 7
+http://pureheatentertainment.com/documents/First-Time_Inquiry_Policy.html
+0 2
+https://www.pureheatentertainment.com/css/main.css
+0 6
+https://www.pureheatentertainment.com/documents/First-Time_Inquiry_Policy.html
+0 1
+https://www.pureheatentertainment.com/
+0 27
+http://pureheatentertainment.com
+0 1
+https://www.wonvision.com
+0 1
+# End Of Table - referrers
+# -agents- 
+Mozilla/5.0 (Windows NT 5.1; rv:2.0b13pre) Gecko/20110223 Firefox/4.0b13pre
+0 1
+Mozilla/5.0
+0 16
+Mozilla/5.0 (compatible;PetalBot;+https://webmaster.petalsearch.com/site/petalbot)
+0 6
+Mozilla/5.0 (compatible; Konqueror/4.1; DragonFly) KHTML/4.1.4 (like Gecko)
+0 1
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+0 21
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/102.0.0.0 Safari/537.36
+0 1
+Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.4125.152 Safari/537.36 LBBROWSER
+0 1
+Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0
+0 7
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like Gecko) Brave Chrome/89.0.4389.90 Safari/537.3
+0 1
+Mozilla/5.0 (compatible; MJ12bot/v2.0.4; http://mj12bot.com/)
+0 16
+Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/30.0.1599.17 Safari/537.36
+0 1
+Mozilla/5.0 (Linux; Android 8.1.0; LM-X210CMR) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/76.0.3809.111 Mobile Safari/537.
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/89.0.4389.114 Safari/537.36
+0 1
+Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.117 Safari/537.36
+0 3
+Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Brave Chrome/78.0.3904.108 Safari/537.36
+0 1
+Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:123.0) Gecko/20100101 Firefox/123.0
+0 2
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.4951.64 Safari/537.36
+0 1
+Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/77.0.4000.0 Iron Safari/537.36
+0 1
+Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.114 Safari/537.36
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.163 Safari/537.36
+0 1
+Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.122 Safari/537.36
+0 1
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
+0 1
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+0 4
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:123.0) Gecko/20100101 Firefox/123.0
+0 7
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.75 Safari/537.36
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+0 5
+Mozilla/5.0 (X11; Linux i686; rv:2.0b10) Gecko/20100101 Firefox/4.0b10
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.113 Safari/537.36
+0 14
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/76.0.3809.132 Safari/537.36
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like Gecko) Brave Chrome/86.0.4240.75 Safari/537.3
+0 1
+Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+0 9
+\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36\"
+0 16
+Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)
+0 15
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0
+0 3
+Mozilla/5.0 (Windows  U  Windows NT 5.1  en-US) AppleWebKit/534.12 (KHTML, like Gecko) Chrome/9.0.583.0 Safari/534.12
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compat
+0 14
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/20100101 Firefox/121.0
+0 4
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.6312.86 Safari/537.36 BitSightBot/1.0
+0 15
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.182
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+0 5
+Go-http-client/1.1
+0 1
+Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+0 43
+Mozilla/5.0 (X11; U; Linux x86_64; pl-PL; rv:2.0) Gecko/20110307 Firefox/4.0
+0 1
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+0 3
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.19
+0 13
+Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+0 7
+Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:124.0) Gecko/20100101 Firefox/124.0
+0 2
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15
+0 3
+Mozilla/5.0 (compatible; Barkrowler/0.9; +https://babbar.tech/crawler)
+0 2
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/600.2.5 (KHTML, like Gecko) Version/8.0.2 Safari/600.2.5 (TestUse
+0 10
+Mozilla/5.0 (Macintosh; U; PPC Mac OS X; de-de) AppleWebKit/418.9.1 (KHTML, like Gecko) Safari/419.3
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_5_8) AppleWebKit/534.31 (KHTML, like Gecko) Chrome/13.0.748.0 Safari/534.31
+0 1
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/123.0.6312.86 Safari/537.36
+0 8
+Mozilla/5.0 (compatible; SeznamBot/4.0; +https://o-seznam.cz/napoveda/vyhledavani/en/seznambot-crawler/)
+0 5
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.134 Safari/537.36
+0 1
+Mozilla/5.0 (Linux; Android 11; Nokia G50) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.6312.61 Mobile Safari/537.36
+0 1
+Mozilla/5.0 (compatible; IbouBot/1.0; +bot@ibou.io; +https://ibou.io/iboubot.html)
+0 5
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.3307.44 Safari/537.36
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.
+0 1
+Mozilla/5.0 (X11; Ubuntu; Linux i686; rv:114.0) Gecko/20100101 Firefox/114.0
+0 2
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:122.0) Gecko/20100101 Firefox/122.0
+0 2
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.150 Safari/537.36
+0 1
+Mozilla/5.0 (X11; Linux x86_64; rv:142.0) Gecko/20100101 Firefox/142.0
+0 8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E14
+0 3
+Mozilla/5.0 (X11; Linux amd64) AppleWebKit/535.1 (KHTML, like Gecko) Chrome/13.0.782.24 Safari/535.1
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/37.0.2049.0 Safari/537.36
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_5_8) AppleWebKit/535.1 (KHTML, like Gecko) Chrome/14.0.803.0 Safari/535.1
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36 Edg/121.0.0.0
+0 1
+Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:114.0) Gecko/20100101 Firefox/114.0
+0 8
+Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://
+0 16
+Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:122.0) Gecko/20100101 Firefox/122.0
+0 2
+Mozilla/5.0 (Macintosh; U; Mac OS X Mach-O; en-US; rv:2.0a) Gecko/20040614 Firefox/3.0.0
+0 1
+Mozilla/5.0 (Windows; U; Windows NT 6.0; en-US) AppleWebKit/534.16 (KHTML, like Gecko) Chrome/10.0.648.133 Safari/534.16
+0 1
+Mozilla/5.0 (compatible; MJ12bot/v1.4.8; http://mj12bot.com/)
+0 2
+Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.63 Safari/537.36
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/605.1.15
+0 2
+Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots)
+0 2
+python-requests/2.31.0
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+0 6
+python-httpx/0.28.1
+0 2
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36
+0 5
+Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.41 YaBrowser/21.2.0.1099 Yowser/
+0 2
+Mozilla/5.0 (Linux; Android 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; Bytespider; spider-
+0 15
+Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.111 YaBrowser/21.2.1.108 Yowser/2.5 Safa
+0 1
+Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Sc
+0 19
+Mozilla/5.0 AppleWebKit/605.1.15 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/605.1.15
+0 4
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.4951.64 Safari/537.36
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+0 1
+Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/35.0.3319.102 Safari/537.36
+0 1
+Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.7499.192 Mobile
+0 22
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.150 Safari/537.36
+0 1
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.3; +https://openai.com/gptbot)
+0 98
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot
+0 6
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+0 4
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+0 4
+Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+0 1
+Mozilla/5.0 (X11; Linux x86_64; rv:123.0) Gecko/20100101 Firefox/123.0
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_4) AppleWebKit/537.36 (KHTML, like Gecko) Brave Chrome/87.0.4280.101 Safari/537.
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0
+0 5
+Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.7559.109 Mobile
+0 1
+Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/533.2 (KHTML, like Gecko) Chrome/5.0.342.2 Safari/533.2
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:81.0) Gecko/20100101 Firefox/81.0
+0 1
+Mozilla/5.0 (X11; U; Linux i686; en-US) AppleWebKit/534.13 (KHTML, like Gecko) Ubuntu/9.10 Chromium/9.0.592.0 Chrome/9.0.592.
+0 1
+Mozilla/5.0 (compatible; wpbot/1.4; +https://forms.gle/ajBaxygz9jSR8p8G9)
+0 4
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36
+0 3
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_6_8) AppleWebKit/534.24 (KHTML, like Gecko) Chrome/11.0.696.71 Safari/534.24
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15
+0 4
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.7559.132 Mobile
+0 13
+Mozilla/5.0 (Macintosh; Intel Mac OS X 12_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
+0 1
+Mozilla/5.0 (compatible; SkynetBot/1.0)
+0 1
+Mozilla/5.0 (X11; U; Linux i686; en-US; rv:1.9.2.1) Gecko/20100122 firefox/3.6.1
+0 1
+Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/99.0.4844.51 Safari/537.36 Edg/99.0.1
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/105.0.0.0 Safari/537.36
+0 2
+# End Of Table - agents
+# -search strings- 
+# End Of Table - search strings
+# -usernames- 
+# End Of Table - usernames
